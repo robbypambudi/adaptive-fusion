@@ -309,7 +309,9 @@ def _same_checkpoints(a: dict[str, Any], b: dict[str, Any], methods: Sequence[st
 
 
 def _load_full_model(ctx: Context, path: Path, method: str) -> torch.nn.Module:
-    model = build_model(method, ctx.data.input_dims, ctx.cfg.training).to(ctx.device)
+    model = build_model(method, ctx.data.input_dims, ctx.cfg.training, ctx.data.n_classes).to(
+        ctx.device
+    )
     model.load_state_dict(torch.load(path, map_location=ctx.device, weights_only=True))
     model.eval()
     return model
@@ -355,7 +357,7 @@ def stage_full(ctx: Context, seed: int) -> dict[str, Any]:
                 "best_val_loss": tm.best_selection_loss,
                 "best_epoch": tm.best_epoch,
                 "epochs_run": tm.epochs_run,
-                "val": classification_metrics(y_val, probs.argmax(1), probs[:, 1]),
+                "val": classification_metrics(y_val, probs.argmax(1), probs),
                 # Pembanding kewajaran, bukan syarat lulus (GMM-001).
                 "notebook_reference_best_val_loss": reference.get(method),
                 "n_optimizer": len(tm.optimizer_indices),
@@ -451,6 +453,7 @@ def stage_oof(ctx: Context, seed: int) -> dict[str, Any]:
         n_methods = len(ctx.cfg.methods)
         conf_val = np.zeros((len(dev.val), n_methods))
         pred_val = np.zeros((n_methods, len(dev.val)), dtype=np.int64)
+        # P(kelas 1); hanya bermakna untuk biner, tidak dibaca tahap lain (dipertahankan).
         prob_pos_val = np.zeros((n_methods, len(dev.val)))
         for j, method in enumerate(ctx.cfg.methods):
             path = manifest_path(full, "files", f"checkpoint_{method}", ctx.base)
@@ -659,14 +662,14 @@ def stage_test(ctx: Context, seed: int) -> dict[str, Any]:
         selection = json.loads(manifest_path(select, "files", "selection", ctx.base).read_text())
 
         preds = np.zeros((n_methods, len(test_idx)), dtype=np.int64)
-        prob_pos = np.zeros((n_methods, len(test_idx)))
+        prob_all = np.zeros((n_methods, len(test_idx), ctx.data.n_classes))
         conf_test = np.zeros((len(test_idx), n_methods))
         for j, m in enumerate(methods):
             path = manifest_path(full, "files", f"checkpoint_{m}", ctx.base)
             probs = predict_proba(
                 _load_full_model(ctx, path, m), ctx.data.features, test_idx, ctx.device
             )
-            preds[j], prob_pos[j] = probs.argmax(1), probs[:, 1]
+            preds[j], prob_all[j] = probs.argmax(1), probs
             conf_test[:, j] = true_class_confidence(probs, y_test)
 
         with open(manifest_path(select, "files", "featurizer", ctx.base), "rb") as f:
@@ -695,7 +698,7 @@ def stage_test(ctx: Context, seed: int) -> dict[str, Any]:
 
         def routed(r: np.ndarray) -> dict[str, Any]:
             pred = select_per_sample(preds, r)
-            return classification_metrics(y_test, pred, select_per_sample(prob_pos, r))
+            return classification_metrics(y_test, pred, select_per_sample(prob_all, r))
 
         y_router_test = router_labels(conf_test)
         result = {
@@ -710,11 +713,11 @@ def stage_test(ctx: Context, seed: int) -> dict[str, Any]:
             "val": selection["val"],
             "test": {
                 "global": {
-                    m: classification_metrics(y_test, preds[j], prob_pos[j])
+                    m: classification_metrics(y_test, preds[j], prob_all[j])
                     for j, m in enumerate(methods)
                 },
                 "dynamic": classification_metrics(
-                    y_test, dyn_pred, select_per_sample(prob_pos, routes)
+                    y_test, dyn_pred, select_per_sample(prob_all, routes)
                 ),
                 "majority_router": {
                     "method": methods[majority],

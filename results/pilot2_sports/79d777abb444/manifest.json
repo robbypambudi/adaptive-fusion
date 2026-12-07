@@ -1,0 +1,47 @@
+{
+  "files": {
+    "featurizer": {
+      "path": "data/processed/pilot2_sports/79d777abb444/router_model/seed42/featurizer.pkl",
+      "sha256": "115a54811b94441b72b6f5f95fd64db47b8e048e8a384e8bd914d2529a3c5b5f"
+    },
+    "router": {
+      "path": "data/processed/pilot2_sports/79d777abb444/router_model/seed42/router.pt",
+      "sha256": "fbda91a9d046bcdd1cc64543ba44f423acf06fa0b36c3abf00d9ad91f41c3619"
+    },
+    "selection": {
+      "path": "results/pilot2_sports/79d777abb444/router_selection/seed42.json",
+      "sha256": "be1484da8a1e7e1cc159e7843986325a827645dab1e13dc32147679778e6ed07"
+    }
+  },
+  "identity": {
+    "config_sha256": "fa1fa3126efa4a62f4cc95a156e3c1d07bf82e2aa0164a40f79d98c4b05c3870",
+    "dataset_id": "pilot2_sports",
+    "run_id": "79d777abb444",
+    "seed": 42,
+    "source_fingerprint": "19af1c6dc7f5a27153cade18876f74e1a4ac9250cf2ee1d15934ef2a77573449",
+    "split_sha256": "0261bebe6b3422f4da415ba13b97f2897565564719e2d4767f7bfa7a91ee3476",
+    "stage": "select",
+    "upstream": {
+      "full": "e32a181dfc82",
+      "oof": "95ad0718ac7d"
+    }
+  },
+  "inputs": {
+    "checkpoint_concat": {
+      "path": "checkpoints/pilot2_sports/e32a181dfc82/full/concat_seed42.pt",
+      "sha256": "e76ed21268ec2e9ba38bc45288bd2bb6bf149dc33c1a0a699a8da58315578770"
+    },
+    "checkpoint_cross_attn": {
+      "path": "checkpoints/pilot2_sports/e32a181dfc82/full/cross_attn_seed42.pt",
+      "sha256": "967d161a36a2b3586bc1c077f11026b2b684ba0f9bf9fd561162589c6e0fd761"
+    },
+    "checkpoint_mean": {
+      "path": "checkpoints/pilot2_sports/e32a181dfc82/full/mean_seed42.pt",
+      "sha256": "b3bb739dd1ad994c13012254f46f260c7daf4371ea3b281705ee88d7b0d3f303"
+    },
+    "confidences": {
+      "path": "data/processed/pilot2_sports/95ad0718ac7d/router/seed42/confidences.npz",
+      "sha256": "0eca0adab6b7aeb11dce5fd2bb2dabea5b2e4bdf2f67a2d716da4bbf5e883436"
+    }
+  }
+}

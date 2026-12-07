@@ -1,0 +1,164 @@
+{
+ "per_modality": {
+  "image": {
+   "dim": 768,
+   "norm": {
+    "mean": 46.76152038574219,
+    "p5": 44.82549934387207,
+    "p25": 46.254775047302246,
+    "p50": 46.89560890197754,
+    "p75": 47.432870864868164,
+    "p95": 48.19828071594238
+   },
+   "pca_dims_for": {
+    "50%": 83,
+    "80%": 284,
+    "90%": 432,
+    "95%": 549
+   },
+   "participation_ratio": 186.19152767361092
+  },
+  "text": {
+   "dim": 768,
+   "norm": {
+    "mean": 1.0,
+    "p5": 0.9999999403953552,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0000001192092896
+   },
+   "pca_dims_for": {
+    "50%": 29,
+    "80%": 139,
+    "90%": 231,
+    "95%": 317
+   },
+   "participation_ratio": 31.26282885075119
+  },
+  "title": {
+   "dim": 768,
+   "norm": {
+    "mean": 1.0,
+    "p5": 0.9999999403953552,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 1.0
+   },
+   "pca_dims_for": {
+    "50%": 45,
+    "80%": 160,
+    "90%": 250,
+    "95%": 335
+   },
+   "participation_ratio": 97.12232400738269
+  }
+ },
+ "cka": {
+  "image~text": 0.14915902894599298,
+  "image~title": 0.3634565537870292,
+  "text~title": 0.2710377761843039
+ },
+ "title_text_cosine": {
+  "mean": 0.7310821413993835,
+  "p5": 0.44471545666456225,
+  "p25": 0.6934914141893387,
+  "p50": 0.771123468875885,
+  "p75": 0.8213559091091156,
+  "p95": 0.8798840850591658
+ },
+ "_meta": {
+  "dataset_id": "pilot2_home",
+  "source_fingerprint": "0f0d5c29ed1171e6a28f73bc452df20bc60a7a58e1d24d9dae2ad77e6e2d2d2d",
+  "split_sha256": "1551d997c40b7e2406950daa1ef3e997c15883135f20c8265bfb19e7edb53314",
+  "run_ids": {
+   "42": {
+    "full": "808fa793f2c4",
+    "oof": "e3b8bbbd2d09",
+    "select": "25736d7cf4b6"
+   }
+  },
+  "pilot": true,
+  "analysis_config": {
+   "probe": {
+    "l2": 0.001,
+    "max_iter": 300,
+    "modality_sets": [
+     [
+      "image"
+     ],
+     [
+      "title"
+     ],
+     [
+      "text"
+     ],
+     [
+      "image",
+      "title"
+     ],
+     [
+      "image",
+      "text"
+     ],
+     [
+      "title",
+      "text"
+     ],
+     [
+      "image",
+      "title",
+      "text"
+     ]
+    ],
+    "pca_dims": [
+     8,
+     16,
+     32,
+     64,
+     128,
+     256,
+     512,
+     768
+    ]
+   },
+   "embedding": {
+    "pca_subsample": 20000,
+    "cka_subsample": 10000
+   },
+   "router": {
+    "margin_thresholds": [
+     0.01,
+     0.05
+    ]
+   },
+   "metrics": {
+    "ece_bins": 15
+   },
+   "latency": {
+    "warmup": 10,
+    "repeats": 50,
+    "batch_sizes": [
+     1,
+     256
+    ],
+    "devices": [
+     "cuda",
+     "cpu"
+    ],
+    "cpu_threads": 1,
+    "encoder_batch_sizes": [
+     1,
+     32
+    ],
+    "encoder_samples": 64
+   },
+   "seed": 0
+  },
+  "seconds": 0.8189659118652344,
+  "device": "cuda",
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5090"
+ }
+}

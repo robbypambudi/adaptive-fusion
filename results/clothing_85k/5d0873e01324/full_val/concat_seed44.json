@@ -1,0 +1,21 @@
+{
+  "best_epoch": 1,
+  "best_val_loss": 0.12515321373939514,
+  "dataset_id": "clothing_85k",
+  "epochs_run": 300,
+  "method": "concat",
+  "n_optimizer": 53956,
+  "n_selection": 13489,
+  "notebook_reference_best_val_loss": null,
+  "run_id": "5d0873e01324",
+  "seed": 44,
+  "val": {
+    "accuracy": 0.950626436355549,
+    "f1": 0.9668920262477629,
+    "n": 13489,
+    "n_correct": 12823,
+    "precision": 0.9610633461804526,
+    "recall": 0.9727918375512654,
+    "roc_auc": 0.9881609385450227
+  }
+}

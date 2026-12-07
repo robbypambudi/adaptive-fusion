@@ -1,0 +1,254 @@
+{
+ "per_seed": {
+  "42": {
+   "val_all_correct": 0.9465292198160783,
+   "val_all_wrong": 0.03693266093147434,
+   "val_decisive": 0.016538119252447345,
+   "label_margin": {
+    "mean": 0.01701858959459286,
+    "p5": 3.999471664428711e-05,
+    "p25": 0.0003476440906524658,
+    "p50": 0.0019879937171936035,
+    "p75": 0.012753799557685852,
+    "p95": 0.09784255623817424
+   },
+   "label_margin_below": {
+    "0.01": 0.7204835360427173,
+    "0.05": 0.896321566300801
+   },
+   "label_dist_train_oof": [
+    20086,
+    18311,
+    15539
+   ],
+   "label_dist_val": [
+    1571,
+    2046,
+    9867
+   ],
+   "label_tv_distance_oof_vs_val": 0.443655443488579,
+   "mean_true_conf_oof_train": {
+    "mean": 0.9315,
+    "concat": 0.9311,
+    "cross_attn": 0.9271
+   },
+   "mean_true_conf_full_val": {
+    "mean": 0.9225,
+    "concat": 0.9223,
+    "cross_attn": 0.9331
+   },
+   "routability": {
+    "label_acc": 0.3180065262533373,
+    "label_balanced_acc": 0.43465215834768106,
+    "majority_label_acc": 0.11650845446455058,
+    "chance_balanced_acc": 0.3333333333333333,
+    "decisive_n": 223,
+    "decisive_acc_logreg_router": 0.4977578475336323,
+    "decisive_acc_majority": 0.5336322869955157,
+    "decisive_acc_best_single": 0.57847533632287,
+    "val_acc_logreg_router": 0.954761198457431
+   }
+  },
+  "43": {
+   "val_all_correct": 0.9426727973894987,
+   "val_all_wrong": 0.034188668051023434,
+   "val_decisive": 0.0231385345594779,
+   "label_margin": {
+    "mean": 0.01657818759592048,
+    "p5": 5.841255187988281e-05,
+    "p25": 0.00042216479778289795,
+    "p50": 0.00197601318359375,
+    "p75": 0.012106120586395264,
+    "p95": 0.08909548521041866
+   },
+   "label_margin_below": {
+    "0.01": 0.7274547611984574,
+    "0.05": 0.9013645802432513
+   },
+   "label_dist_train_oof": [
+    10467,
+    9506,
+    33963
+   ],
+   "label_dist_val": [
+    1143,
+    3997,
+    8344
+   ],
+   "label_tv_distance_oof_vs_val": 0.12017947196677543,
+   "mean_true_conf_oof_train": {
+    "mean": 0.9228,
+    "concat": 0.9241,
+    "cross_attn": 0.9307
+   },
+   "mean_true_conf_full_val": {
+    "mean": 0.9204,
+    "concat": 0.9276,
+    "cross_attn": 0.9334
+   },
+   "routability": {
+    "label_acc": 0.5764609908039158,
+    "label_balanced_acc": 0.3762045976103188,
+    "majority_label_acc": 0.61880747552655,
+    "chance_balanced_acc": 0.3333333333333333,
+    "decisive_n": 312,
+    "decisive_acc_logreg_router": 0.5512820512820513,
+    "decisive_acc_majority": 0.5737179487179487,
+    "decisive_acc_best_single": 0.5737179487179487,
+    "val_acc_logreg_router": 0.9554286561851083
+   }
+  },
+  "44": {
+   "val_all_correct": 0.9492732126965292,
+   "val_all_wrong": 0.03893503411450608,
+   "val_decisive": 0.011791753188964698,
+   "label_margin": {
+    "mean": 0.008025862803759939,
+    "p5": 2.5570392608642578e-05,
+    "p25": 0.00012545287609100342,
+    "p50": 0.0006664693355560303,
+    "p75": 0.005257859826087952,
+    "p95": 0.04400900006294248
+   },
+   "label_margin_below": {
+    "0.01": 0.816523286858499,
+    "0.05": 0.9589142687629784
+   },
+   "label_dist_train_oof": [
+    17531,
+    7786,
+    28619
+   ],
+   "label_dist_val": [
+    3115,
+    5818,
+    4551
+   ],
+   "label_tv_distance_oof_vs_val": 0.2871180658558291,
+   "mean_true_conf_oof_train": {
+    "mean": 0.93,
+    "concat": 0.9287,
+    "cross_attn": 0.9296
+   },
+   "mean_true_conf_full_val": {
+    "mean": 0.9312,
+    "concat": 0.9328,
+    "cross_attn": 0.9314
+   },
+   "routability": {
+    "label_acc": 0.3762236725007416,
+    "label_balanced_acc": 0.4023799046501952,
+    "majority_label_acc": 0.33751112429546126,
+    "chance_balanced_acc": 0.3333333333333333,
+    "decisive_n": 159,
+    "decisive_acc_logreg_router": 0.5157232704402516,
+    "decisive_acc_majority": 0.5094339622641509,
+    "decisive_acc_best_single": 0.5408805031446541,
+    "val_acc_logreg_router": 0.9553544942153663
+   }
+  }
+ },
+ "label_agreement_across_seeds_val": {
+  "42~43": {
+   "observed": 0.5712696529219816,
+   "chance": 0.5076704893704405
+  },
+  "42~44": {
+   "observed": 0.42754375556214774,
+   "chance": 0.339360916540746
+  },
+  "43~44": {
+   "observed": 0.47107683180065263,
+   "chance": 0.35633679711458677
+  }
+ },
+ "_meta": {
+  "dataset_id": "electronics_85k",
+  "source_fingerprint": "f4d14bd75a01a59410c66bf29bd9736a86bb76d4781ab3051cb9efaf0306faa6",
+  "split_sha256": "9ace1f53ad72f040a8fb5f0f209fa84b8924f939c0b1ca0482fcc12b098245e2",
+  "run_ids": {
+   "42": "b9c15c7efb1d",
+   "43": "bba630b45d77",
+   "44": "f314d4d96dab"
+  },
+  "analysis_config": {
+   "probe": {
+    "l2": 0.001,
+    "max_iter": 300,
+    "modality_sets": [
+     [
+      "image"
+     ],
+     [
+      "title"
+     ],
+     [
+      "text"
+     ],
+     [
+      "image",
+      "title"
+     ],
+     [
+      "image",
+      "text"
+     ],
+     [
+      "title",
+      "text"
+     ],
+     [
+      "image",
+      "title",
+      "text"
+     ]
+    ],
+    "pca_dims": [
+     8,
+     16,
+     32,
+     64,
+     128,
+     256,
+     512,
+     768
+    ]
+   },
+   "embedding": {
+    "pca_subsample": 20000,
+    "cka_subsample": 10000
+   },
+   "router": {
+    "margin_thresholds": [
+     0.01,
+     0.05
+    ]
+   },
+   "metrics": {
+    "ece_bins": 15
+   },
+   "latency": {
+    "warmup": 10,
+    "repeats": 50,
+    "batch_sizes": [
+     1,
+     256
+    ],
+    "devices": [
+     "cuda",
+     "cpu"
+    ],
+    "encoder_batch_sizes": [
+     1,
+     32
+    ],
+    "encoder_samples": 64
+   },
+   "seed": 0
+  },
+  "seconds": 9.94784688949585,
+  "device": "cuda",
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5090"
+ }
+}

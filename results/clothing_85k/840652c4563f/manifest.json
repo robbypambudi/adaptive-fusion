@@ -1,0 +1,39 @@
+{
+  "files": {
+    "checkpoint_concat": {
+      "path": "checkpoints/clothing_85k/840652c4563f/full/concat_seed42.pt",
+      "sha256": "2af4d3b88fc85c5295ace0bc7f625275466fba0154ad3bde650caf26c2764bdd"
+    },
+    "checkpoint_cross_attn": {
+      "path": "checkpoints/clothing_85k/840652c4563f/full/cross_attn_seed42.pt",
+      "sha256": "3ccb67a0bd0bb997b031aa17626bab1b6d4f9ee94336369ee885f5cda5e96dd0"
+    },
+    "checkpoint_mean": {
+      "path": "checkpoints/clothing_85k/840652c4563f/full/mean_seed42.pt",
+      "sha256": "4f8cc3ab49610f513fe4d8135255cb66da376dc4ea7c21f5aed4b0e230f25c49"
+    },
+    "val_concat": {
+      "path": "results/clothing_85k/840652c4563f/full_val/concat_seed42.json",
+      "sha256": "1614f577b15bf3dde83a4341a4863152bfa2703c6d5e15fb9e8b9486759ff790"
+    },
+    "val_cross_attn": {
+      "path": "results/clothing_85k/840652c4563f/full_val/cross_attn_seed42.json",
+      "sha256": "b7ea66d10986643afdb2426dab6976c2156442a4f28080ea506cbbefb96936c8"
+    },
+    "val_mean": {
+      "path": "results/clothing_85k/840652c4563f/full_val/mean_seed42.json",
+      "sha256": "66fcf9501db225cc0c83ed0fdb9e802cacd66c840ae00853a212daf1aa764b22"
+    }
+  },
+  "identity": {
+    "config_sha256": "165669b715e7c987722dbe50d2059fc974f5105b8fb21ed0bd269e92be2a2a92",
+    "dataset_id": "clothing_85k",
+    "run_id": "840652c4563f",
+    "seed": 42,
+    "source_fingerprint": "f19ce40652edd8c57bf1d35df33d95673ef67d72fa128f0e642198148c589358",
+    "split_sha256": "e8388124a9d1b9c4d36b6c0cdb8e8cc4de2fa49fe2eb631dd613e03f8c486a00",
+    "stage": "full",
+    "upstream": {}
+  },
+  "inputs": {}
+}

@@ -1,0 +1,22 @@
+{
+  "best_epoch": 1,
+  "best_val_loss": 0.4978139102458954,
+  "dataset_id": "pilot2_sports",
+  "epochs_run": 300,
+  "method": "mean",
+  "n_optimizer": 7680,
+  "n_selection": 1920,
+  "notebook_reference_best_val_loss": null,
+  "run_id": "e32a181dfc82",
+  "seed": 42,
+  "val": {
+    "accuracy": 0.8453125,
+    "average": "macro",
+    "f1": 0.8073952521535709,
+    "n": 1920,
+    "n_correct": 1623,
+    "precision": 0.8248597363042964,
+    "recall": 0.8125416716884117,
+    "roc_auc": 0.9907559532297153
+  }
+}

@@ -290,6 +290,12 @@ def fig_permutation(rows, n_val, path):
 DATASET_LABEL = {
     "appliances_zip1000": "run zip (subsample notebook: 1000 review, 484 sampel valid)",
     "appliances_full": "dataset penuh (semua review Appliances yang punya gambar)",
+    "clothing_85k": "sampel acak 84.949 review bergambar",
+    "electronics_85k": "sampel acak 84.949 review bergambar",
+}
+DATASET_CATEGORY = {
+    "clothing_85k": "Clothing_Shoes_and_Jewelry",
+    "electronics_85k": "Electronics",
 }
 
 
@@ -379,7 +385,8 @@ def build_pdf(ctx, rows, figs, out_pdf):
     story = [
         Paragraph("Laporan Sementara: GMM-Based Fusion Router", h1),
         Paragraph(
-            f"Amazon Reviews 2023 (Appliances), {DATASET_LABEL.get(dataset_id, dataset_id)} "
+            f"Amazon Reviews 2023 ({DATASET_CATEGORY.get(dataset_id, 'Appliances')}), "
+            f"{DATASET_LABEL.get(dataset_id, dataset_id)} "
             f"&middot; seed {seeds} &middot; {date.today().isoformat()}",
             small,
         ),
@@ -505,11 +512,16 @@ def build_pdf(ctx, rows, figs, out_pdf):
             "&bull; Pipeline berjalan lengkap di data ini. Checklist kebocoran data lolos "
             "pemeriksaan reviewer internal dan seluruh tes otomatis lolos; inspeksi independen "
             "(Codex) atas perbaikan terakhir belum selesai.<br/>"
-            "&bull; Ketiga fusion global hampir setara di validasi (dalam satu seed, selisihnya "
-            f"paling banyak {global_gap} dari {n_val:,} sampel), sehingga label "
-            "'metode terbaik per sampel' sebagian besar ditentukan oleh selisih confidence "
-            "yang sangat kecil.<br/>"
-            "&bull; Langkah berikutnya: (1) inspeksi kode oleh Codex, (2) jalankan test sekali "
+            + (
+                "&bull; Ketiga fusion global hampir setara di validasi (dalam satu seed, "
+                f"selisihnya paling banyak {global_gap} dari {n_val:,} sampel), sehingga label "
+                "'metode terbaik per sampel' kemungkinan banyak ditentukan oleh selisih "
+                "confidence kecil.<br/>"
+                if global_gap / n_val < 0.002
+                else "&bull; Ketiga fusion global berbeda di validasi (dalam satu seed, selisihnya "
+                f"sampai {global_gap} dari {n_val:,} sampel).<br/>"
+            )
+            + "&bull; Langkah berikutnya: (1) inspeksi kode oleh Codex, (2) jalankan test sekali "
             "untuk perbandingan akhir Dynamic vs Global.",
             body,
         ),

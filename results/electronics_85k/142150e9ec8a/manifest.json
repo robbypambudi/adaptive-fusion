@@ -1,0 +1,34 @@
+{
+  "files": {
+    "confidences": {
+      "path": "data/processed/electronics_85k/142150e9ec8a/router/seed43/confidences.npz",
+      "sha256": "591691ac704435ae1471e09757ebeb2019e5ffa8fefa5af4c295f46ab7ef9c06"
+    }
+  },
+  "identity": {
+    "config_sha256": "dd6145fa5dc8e56ee86f9af8b063e49cb03c924635bec4737c30763c9414e4c7",
+    "dataset_id": "electronics_85k",
+    "run_id": "142150e9ec8a",
+    "seed": 43,
+    "source_fingerprint": "f4d14bd75a01a59410c66bf29bd9736a86bb76d4781ab3051cb9efaf0306faa6",
+    "split_sha256": "9ace1f53ad72f040a8fb5f0f209fa84b8924f939c0b1ca0482fcc12b098245e2",
+    "stage": "oof",
+    "upstream": {
+      "full": "6276fbadf0f6"
+    }
+  },
+  "inputs": {
+    "checkpoint_concat": {
+      "path": "checkpoints/electronics_85k/6276fbadf0f6/full/concat_seed43.pt",
+      "sha256": "45c5150428e78942838d32a2d9c5a6fd134a4180e07c8c1eefb0eaa10c4435c7"
+    },
+    "checkpoint_cross_attn": {
+      "path": "checkpoints/electronics_85k/6276fbadf0f6/full/cross_attn_seed43.pt",
+      "sha256": "1712ba9fcfcd7bf61322ddaeefbdf575586d99cec8e2945596d571cc718ff38e"
+    },
+    "checkpoint_mean": {
+      "path": "checkpoints/electronics_85k/6276fbadf0f6/full/mean_seed43.pt",
+      "sha256": "985c487585d8bfa53a3b7575bf6d932ae870051d8b292da46924b02a778fb508"
+    }
+  }
+}

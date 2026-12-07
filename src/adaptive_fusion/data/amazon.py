@@ -36,6 +36,9 @@ class DataConfig:
     subset_csv: str
     embeddings: dict[str, str]
     label_min_rating: float = 4.0
+    # Bila diisi: label = kolom bilangan bulat 0..C-1 di CSV (mis. subkategori produk),
+    # menggantikan aturan rating biner.
+    label_column: str | None = None
     split_seed: int = 42
     test_size: float = 0.2
     val_size: float = 0.2
@@ -54,6 +57,7 @@ class DataConfig:
             subset_csv=raw["subset_csv"],
             embeddings=dict(raw["embeddings"]),
             label_min_rating=float(raw.get("label_min_rating", 4.0)),
+            label_column=raw.get("label_column"),
             split_seed=int(split.get("seed", 42)),
             test_size=float(split.get("test_size", 0.2)),
             val_size=float(split.get("val_size", 0.2)),
@@ -82,6 +86,10 @@ class MultimodalData:
         return len(self.y)
 
     @property
+    def n_classes(self) -> int:
+        return max(int(self.y.max()) + 1, 2)
+
+    @property
     def input_dims(self) -> dict[str, int]:
         return {name: arr.shape[1] for name, arr in self.features.items()}
 
@@ -108,14 +116,21 @@ def load_amazon(cfg: DataConfig) -> MultimodalData:
     """Baca CSV subset + embedding cache, buang baris yang embedding-nya tidak finite."""
     csv_path = cfg.raw_dir / cfg.subset_csv
     subset = pd.read_csv(csv_path, index_col=0)
-    labels = (subset["rating"].to_numpy() >= cfg.label_min_rating).astype(np.int64)
+    if cfg.label_column is None:
+        labels = (subset["rating"].to_numpy() >= cfg.label_min_rating).astype(np.int64)
+        label_rule: dict[str, object] = {"label_min_rating": cfg.label_min_rating}
+    else:
+        labels = subset[cfg.label_column].to_numpy().astype(np.int64)
+        if labels.min() < 0 or len(np.unique(labels)) != labels.max() + 1:
+            raise ValueError(f"kolom label '{cfg.label_column}' harus berisi 0..C-1 tanpa celah")
+        label_rule = {"label_column": cfg.label_column}
 
     embeddings: dict[str, np.ndarray] = {}
     # Fingerprint dikunci per modalitas + aturan label: menukar file antar modalitas atau
     # mengubah ambang rating menghasilkan fingerprint (dan run_id) baru.
     hashes: dict[str, object] = {
         "subset_csv": sha256_file(csv_path),
-        "label_min_rating": cfg.label_min_rating,
+        **label_rule,
     }
     for name in sorted(cfg.embeddings):
         path = cfg.raw_dir / cfg.embeddings[name]
@@ -128,6 +143,10 @@ def load_amazon(cfg: DataConfig) -> MultimodalData:
         hashes[f"embedding:{name}"] = sha256_file(path)
 
     valid = np.all([np.isfinite(arr).all(axis=1) for arr in embeddings.values()], axis=0)
+    if cfg.label_column is not None:
+        kept = np.unique(labels[valid])
+        if len(kept) != labels.max() + 1:
+            raise ValueError("ada kelas yang kosong setelah membuang sampel tanpa embedding valid")
     source_row = np.flatnonzero(valid).astype(np.int64)
     return MultimodalData(
         dataset_id=cfg.dataset_id,

@@ -1,0 +1,22 @@
+{
+  "best_epoch": 2,
+  "best_val_loss": 0.4054754078388214,
+  "dataset_id": "pilot2_home",
+  "epochs_run": 300,
+  "method": "cross_attn",
+  "n_optimizer": 7680,
+  "n_selection": 1920,
+  "notebook_reference_best_val_loss": null,
+  "run_id": "808fa793f2c4",
+  "seed": 42,
+  "val": {
+    "accuracy": 0.8817708333333333,
+    "average": "macro",
+    "f1": 0.8230207952656842,
+    "n": 1920,
+    "n_correct": 1693,
+    "precision": 0.859774234819848,
+    "recall": 0.8027223289818821,
+    "roc_auc": 0.9853891036236265
+  }
+}

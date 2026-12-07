@@ -1,0 +1,16 @@
+# Arahan no. 5: varian ukuran encoder (scripts/encoder_size.py). Subset train/val saja.
+seed: 0
+n_train: 8000
+n_val: 4000
+sizes: [small, base, large]
+image_models:
+  small: facebook/dinov2-small
+  base: facebook/dinov2-base
+  large: facebook/dinov2-large
+text_models:
+  small: BAAI/bge-small-en-v1.5
+  base: BAAI/bge-base-en-v1.5
+  large: BAAI/bge-large-en-v1.5
+image_batch: 64
+l2: 1.0e-3
+max_iter: 300

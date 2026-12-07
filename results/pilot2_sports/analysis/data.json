@@ -1,0 +1,266 @@
+{
+ "n_csv": 12000,
+ "n_valid": 12000,
+ "n_classes": 20,
+ "class_names": [
+  "Sports > Cycling",
+  "Outdoor Recreation > Camping & Hiking",
+  "Fan Shop > Clothing",
+  "Hunting & Fishing > Fishing",
+  "Hunting & Fishing > Shooting",
+  "Sports > Water Sports",
+  "Sports > Golf",
+  "Sports > Team Sports",
+  "Fan Shop > Home & Kitchen",
+  "Fan Shop > Clothing Accessories",
+  "Fan Shop > Auto Accessories",
+  "Sports > Boating & Sailing",
+  "Sports > Other Sports",
+  "Sports > Leisure Sports & Game Room",
+  "Sports > Skates, Skateboards & Scooters",
+  "Exercise & Fitness > Strength Training Equipment",
+  "Hunting & Fishing > Hunting",
+  "Exercise & Fitness > Accessories",
+  "Sports & Outdoor Recreation Accessories > Sports Water Bottles",
+  "Hunting & Fishing > Tactical & Personal Defense"
+ ],
+ "class_counts": [
+  1261,
+  1181,
+  1126,
+  1089,
+  668,
+  563,
+  636,
+  564,
+  542,
+  517,
+  473,
+  445,
+  477,
+  440,
+  398,
+  404,
+  329,
+  307,
+  287,
+  293
+ ],
+ "majority_share": 0.10508333333333333,
+ "imbalance_ratio_max_min": 4.393728222996516,
+ "label_entropy_bits": 4.158343771763687,
+ "split_sizes": {
+  "train": 7680,
+  "val": 1920,
+  "test": 2400
+ },
+ "split_class_share": {
+  "train": [
+   0.1051,
+   0.0984,
+   0.0939,
+   0.0908,
+   0.0556,
+   0.0469,
+   0.053,
+   0.047,
+   0.0452,
+   0.0431,
+   0.0393,
+   0.0371,
+   0.0398,
+   0.0367,
+   0.0331,
+   0.0336,
+   0.0275,
+   0.0257,
+   0.024,
+   0.0243
+  ],
+  "val": [
+   0.1052,
+   0.0984,
+   0.0938,
+   0.0906,
+   0.0557,
+   0.0469,
+   0.0531,
+   0.0469,
+   0.0453,
+   0.0432,
+   0.0396,
+   0.037,
+   0.0396,
+   0.0365,
+   0.0333,
+   0.0339,
+   0.0271,
+   0.0255,
+   0.024,
+   0.0245
+  ],
+  "test": [
+   0.105,
+   0.0983,
+   0.0938,
+   0.0908,
+   0.0558,
+   0.0471,
+   0.0529,
+   0.0471,
+   0.045,
+   0.0429,
+   0.0396,
+   0.0371,
+   0.0396,
+   0.0367,
+   0.0333,
+   0.0338,
+   0.0275,
+   0.0254,
+   0.0238,
+   0.0246
+  ]
+ },
+ "title_words": {
+  "mean": 13.1715,
+  "p5": 4.0,
+  "p25": 7.0,
+  "p50": 11.0,
+  "p75": 18.0,
+  "p95": 28.0
+ },
+ "text_words": {
+  "mean": 126.97958333333334,
+  "p5": 0.0,
+  "p25": 43.0,
+  "p50": 91.0,
+  "p75": 179.0,
+  "p95": 362.0
+ },
+ "text_words_median_by_label": {
+  "Sports > Cycling": 81.0,
+  "Outdoor Recreation > Camping & Hiking": 143.0,
+  "Fan Shop > Clothing": 67.0,
+  "Hunting & Fishing > Fishing": 96.0,
+  "Hunting & Fishing > Shooting": 111.5,
+  "Sports > Water Sports": 108.0,
+  "Sports > Golf": 98.0,
+  "Sports > Team Sports": 81.0,
+  "Fan Shop > Home & Kitchen": 73.0,
+  "Fan Shop > Clothing Accessories": 66.0,
+  "Fan Shop > Auto Accessories": 68.0,
+  "Sports > Boating & Sailing": 97.0,
+  "Sports > Other Sports": 87.0,
+  "Sports > Leisure Sports & Game Room": 101.0,
+  "Sports > Skates, Skateboards & Scooters": 90.0,
+  "Exercise & Fitness > Strength Training Equipment": 183.0,
+  "Hunting & Fishing > Hunting": 77.0,
+  "Exercise & Fitness > Accessories": 159.0,
+  "Sports & Outdoor Recreation Accessories > Sports Water Bottles": 127.0,
+  "Hunting & Fishing > Tactical & Personal Defense": 112.0
+ },
+ "empty_text_share": 0.08308333333333333,
+ "short_text_share": {
+  "<= 3 kata": 0.09425,
+  "<= 10 kata": 0.117,
+  "<= 20 kata": 0.15175
+ },
+ "duplicate_text_share": 0.1185,
+ "duplicate_title_share": 0.00925,
+ "n_products": 12000,
+ "n_stores": 6781,
+ "_meta": {
+  "dataset_id": "pilot2_sports",
+  "source_fingerprint": "19af1c6dc7f5a27153cade18876f74e1a4ac9250cf2ee1d15934ef2a77573449",
+  "split_sha256": "0261bebe6b3422f4da415ba13b97f2897565564719e2d4767f7bfa7a91ee3476",
+  "run_ids": {
+   "42": {
+    "full": "e32a181dfc82",
+    "oof": "95ad0718ac7d",
+    "select": "79d777abb444"
+   }
+  },
+  "pilot": true,
+  "analysis_config": {
+   "probe": {
+    "l2": 0.001,
+    "max_iter": 300,
+    "modality_sets": [
+     [
+      "image"
+     ],
+     [
+      "title"
+     ],
+     [
+      "text"
+     ],
+     [
+      "image",
+      "title"
+     ],
+     [
+      "image",
+      "text"
+     ],
+     [
+      "title",
+      "text"
+     ],
+     [
+      "image",
+      "title",
+      "text"
+     ]
+    ],
+    "pca_dims": [
+     8,
+     16,
+     32,
+     64,
+     128,
+     256,
+     512,
+     768
+    ]
+   },
+   "embedding": {
+    "pca_subsample": 20000,
+    "cka_subsample": 10000
+   },
+   "router": {
+    "margin_thresholds": [
+     0.01,
+     0.05
+    ]
+   },
+   "metrics": {
+    "ece_bins": 15
+   },
+   "latency": {
+    "warmup": 10,
+    "repeats": 50,
+    "batch_sizes": [
+     1,
+     256
+    ],
+    "devices": [
+     "cuda",
+     "cpu"
+    ],
+    "cpu_threads": 1,
+    "encoder_batch_sizes": [
+     1,
+     32
+    ],
+    "encoder_samples": 64
+   },
+   "seed": 0
+  },
+  "seconds": 0.11861801147460938,
+  "device": "cuda",
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5090"
+ }
+}

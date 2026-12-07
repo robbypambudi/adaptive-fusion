@@ -1,0 +1,175 @@
+{
+ "seed": 42,
+ "models": {
+  "mean": {
+   "params": 1579778,
+   "flops_per_sample": 3146752
+  },
+  "concat": {
+   "params": 2104066,
+   "flops_per_sample": 4195328
+  },
+  "cross_attn": {
+   "params": 2631426,
+   "flops_per_sample": 6296576
+  }
+ },
+ "router": {
+  "gmm": {
+   "covariance_type": "diag",
+   "n_components": 5,
+   "pca_dim": 16
+  },
+  "router_params": 291,
+  "pca_components": 16,
+  "gmm_params_approx": 165
+ },
+ "latency_ms": {
+  "cuda": {
+   "1": {
+    "fusion_mean": 0.4065615003128187,
+    "fusion_concat": 0.4173465003987076,
+    "fusion_cross_attn": 0.8518369995726971,
+    "router_cpu_featurizer": 0.246718500420684,
+    "router_mlp_cpu": 0.014662000467069447,
+    "dynamic_e2e_router_plus_all_three": 2.8417904995876597,
+    "global_e2e_concat": 0.4737879999083816,
+    "dynamic_router_plus_one_model_upper": 1.1132175004604505
+   },
+   "256": {
+    "fusion_mean": 0.42675599888752913,
+    "fusion_concat": 0.42201050018775277,
+    "fusion_cross_attn": 0.8805249999568332,
+    "router_cpu_featurizer": 2.078047999930277,
+    "router_mlp_cpu": 0.02300649975950364,
+    "dynamic_e2e_router_plus_all_three": 5.823270499604405,
+    "global_e2e_concat": 0.7640394996997202,
+    "dynamic_router_plus_one_model_upper": 2.981579499646614
+   }
+  },
+  "cpu": {
+   "1": {
+    "fusion_mean": 0.2413909996903385,
+    "fusion_concat": 0.28126150027674157,
+    "fusion_cross_attn": 0.5866225001227576,
+    "router_cpu_featurizer": 0.23996849995455705,
+    "router_mlp_cpu": 0.014680999811389484,
+    "dynamic_e2e_router_plus_all_three": 2.326525999706064,
+    "global_e2e_concat": 0.2691394993235008,
+    "dynamic_router_plus_one_model_upper": 0.8412719998887042
+   },
+   "256": {
+    "fusion_mean": 7.637281999450352,
+    "fusion_concat": 9.643753000091237,
+    "fusion_cross_attn": 15.02921749943198,
+    "router_cpu_featurizer": 1.7935839996425784,
+    "router_mlp_cpu": 0.022356000044965185,
+    "dynamic_e2e_router_plus_all_three": 36.087671000132104,
+    "global_e2e_concat": 9.462052499657148,
+    "dynamic_router_plus_one_model_upper": 16.845157499119523
+   }
+  }
+ },
+ "train_epoch_seconds": {
+  "mean": 0.8901498300001549,
+  "concat": 0.8786033710002812,
+  "cross_attn": 1.7018094630002452
+ },
+ "cpu_threads": 1,
+ "train_peak_gpu_mb": {
+  "mean": 532.27734375,
+  "concat": 539.8515625,
+  "cross_attn": 553.58251953125
+ },
+ "_meta": {
+  "dataset_id": "clothing_85k",
+  "source_fingerprint": "f19ce40652edd8c57bf1d35df33d95673ef67d72fa128f0e642198148c589358",
+  "split_sha256": "e8388124a9d1b9c4d36b6c0cdb8e8cc4de2fa49fe2eb631dd613e03f8c486a00",
+  "run_ids": {
+   "42": "c69bb48ea498",
+   "43": "9a29bfbbbac1",
+   "44": "1d22452beba4"
+  },
+  "pilot": false,
+  "analysis_config": {
+   "probe": {
+    "l2": 0.001,
+    "max_iter": 300,
+    "modality_sets": [
+     [
+      "image"
+     ],
+     [
+      "title"
+     ],
+     [
+      "text"
+     ],
+     [
+      "image",
+      "title"
+     ],
+     [
+      "image",
+      "text"
+     ],
+     [
+      "title",
+      "text"
+     ],
+     [
+      "image",
+      "title",
+      "text"
+     ]
+    ],
+    "pca_dims": [
+     8,
+     16,
+     32,
+     64,
+     128,
+     256,
+     512,
+     768
+    ]
+   },
+   "embedding": {
+    "pca_subsample": 20000,
+    "cka_subsample": 10000
+   },
+   "router": {
+    "margin_thresholds": [
+     0.01,
+     0.05
+    ]
+   },
+   "metrics": {
+    "ece_bins": 15
+   },
+   "latency": {
+    "warmup": 10,
+    "repeats": 50,
+    "batch_sizes": [
+     1,
+     256
+    ],
+    "devices": [
+     "cuda",
+     "cpu"
+    ],
+    "cpu_threads": 1,
+    "encoder_batch_sizes": [
+     1,
+     32
+    ],
+    "encoder_samples": 64
+   },
+   "seed": 0
+  },
+  "seconds": 24.78335213661194,
+  "device": "cuda",
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5090"
+ }
+}

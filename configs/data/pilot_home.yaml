@@ -1,0 +1,19 @@
+# PILOT screening v2 (docs/rencana-riset-lanjutan.md §5): 12.000 produk acak dari metadata Amazon
+# Reviews 2023 (Home_and_Kitchen), label = path subkategori di bawah 'Home & Kitchen' level 1
+# (kelas ≥ 1% populasi, maks 20). Hanya tahap dev (train/val); test pilot tidak dipakai.
+# Dibangun: scripts/build_product_dataset.py --root 'Home & Kitchen' --level 1 --min-share 0.01
+#   --max-classes 20 --sample-n 12000 --sample-seed 7 --out data/raw/amazon_2023_meta_home_pilot2
+# (Pilot v1 di *_pilot / home11_pilot memakai label nama-level tanpa path: tidak dipakai, review.)
+dataset_id: pilot2_home
+raw_dir: data/raw/amazon_2023_meta_home_pilot2
+processed_dir: data/processed
+subset_csv: home.csv
+embeddings:
+  image: home_image_emb.npy
+  title: home_title_emb.npy
+  text: home_text_emb.npy
+label_column: label
+split:
+  seed: 42
+  test_size: 0.2
+  val_size: 0.2

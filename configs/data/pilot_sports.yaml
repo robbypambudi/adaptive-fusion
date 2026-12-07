@@ -1,0 +1,19 @@
+# PILOT screening v2 (docs/rencana-riset-lanjutan.md §5): 12.000 produk acak dari metadata Amazon
+# Reviews 2023 (Sports_and_Outdoors), label = path subkategori di bawah 'Sports & Outdoors' level 2
+# (kelas ≥ 1% populasi, maks 20). Hanya tahap dev (train/val); test pilot tidak dipakai.
+# Dibangun: scripts/build_product_dataset.py --root 'Sports & Outdoors' --level 2 --min-share 0.01
+#   --max-classes 20 --sample-n 12000 --sample-seed 7 --out data/raw/amazon_2023_meta_sports_pilot2
+# (Pilot v1 di *_pilot / home11_pilot memakai label nama-level tanpa path: tidak dipakai, review.)
+dataset_id: pilot2_sports
+raw_dir: data/raw/amazon_2023_meta_sports_pilot2
+processed_dir: data/processed
+subset_csv: sports.csv
+embeddings:
+  image: sports_image_emb.npy
+  title: sports_title_emb.npy
+  text: sports_text_emb.npy
+label_column: label
+split:
+  seed: 42
+  test_size: 0.2
+  val_size: 0.2

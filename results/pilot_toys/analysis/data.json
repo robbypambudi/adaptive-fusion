@@ -1,0 +1,259 @@
+{
+ "n_csv": 12000,
+ "n_valid": 11998,
+ "n_classes": 20,
+ "class_names": [
+  "Preschool",
+  "Games & Accessories",
+  "Party Supplies",
+  "Toy Figures & Playsets",
+  "Remote & App Controlled Vehicles & Parts",
+  "Sports & Outdoor Play",
+  "Arts & Crafts",
+  "Puzzles",
+  "Novelty & Gag Toys",
+  "Dolls & Accessories",
+  "Stuffed Animals & Plush Toys",
+  "Collectible Toys",
+  "Dress Up & Pretend Play",
+  "Learning & Education",
+  "Building Toys",
+  "Baby & Toddler Toys",
+  "Remote & App Controlled Vehicle Parts",
+  "Kids' Electronics",
+  "Vehicles",
+  "Power Plant & Driveline Systems"
+ ],
+ "class_counts": [
+  2041,
+  1498,
+  1200,
+  1077,
+  776,
+  705,
+  633,
+  610,
+  609,
+  400,
+  386,
+  396,
+  382,
+  288,
+  274,
+  202,
+  173,
+  173,
+  117,
+  58
+ ],
+ "majority_share": 0.17011168528088014,
+ "imbalance_ratio_max_min": 35.189655172413794,
+ "label_entropy_bits": 3.8858135974001433,
+ "split_sizes": {
+  "train": 7678,
+  "val": 1920,
+  "test": 2400
+ },
+ "split_class_share": {
+  "train": [
+   0.1701,
+   0.1248,
+   0.1,
+   0.0899,
+   0.0647,
+   0.0587,
+   0.0527,
+   0.0508,
+   0.0508,
+   0.0333,
+   0.0322,
+   0.0331,
+   0.0319,
+   0.024,
+   0.0228,
+   0.0169,
+   0.0143,
+   0.0143,
+   0.0098,
+   0.0048
+  ],
+  "val": [
+   0.1703,
+   0.125,
+   0.1,
+   0.0896,
+   0.0646,
+   0.0589,
+   0.0526,
+   0.051,
+   0.0505,
+   0.0333,
+   0.0323,
+   0.0328,
+   0.0318,
+   0.024,
+   0.0229,
+   0.0167,
+   0.0146,
+   0.0146,
+   0.0099,
+   0.0047
+  ],
+  "test": [
+   0.17,
+   0.125,
+   0.1,
+   0.0896,
+   0.0646,
+   0.0588,
+   0.0529,
+   0.0508,
+   0.0508,
+   0.0333,
+   0.0321,
+   0.0329,
+   0.0317,
+   0.0242,
+   0.0229,
+   0.0167,
+   0.0146,
+   0.0146,
+   0.0096,
+   0.005
+  ]
+ },
+ "title_words": {
+  "mean": 15.911818636439406,
+  "p5": 5.0,
+  "p25": 9.0,
+  "p50": 14.0,
+  "p75": 23.0,
+  "p95": 32.0
+ },
+ "text_words": {
+  "mean": 143.33022170361727,
+  "p5": 0.0,
+  "p25": 49.0,
+  "p50": 122.0,
+  "p75": 211.0,
+  "p95": 370.0
+ },
+ "text_words_median_by_label": {
+  "Preschool": 146.0,
+  "Games & Accessories": 127.0,
+  "Party Supplies": 157.0,
+  "Toy Figures & Playsets": 86.0,
+  "Remote & App Controlled Vehicles & Parts": 107.5,
+  "Sports & Outdoor Play": 160.0,
+  "Arts & Crafts": 129.0,
+  "Puzzles": 120.5,
+  "Novelty & Gag Toys": 129.0,
+  "Dolls & Accessories": 113.5,
+  "Stuffed Animals & Plush Toys": 92.0,
+  "Collectible Toys": 74.0,
+  "Dress Up & Pretend Play": 124.5,
+  "Learning & Education": 123.0,
+  "Building Toys": 100.0,
+  "Baby & Toddler Toys": 163.5,
+  "Remote & App Controlled Vehicle Parts": 110.0,
+  "Kids' Electronics": 143.0,
+  "Vehicles": 89.0,
+  "Power Plant & Driveline Systems": 65.5
+ },
+ "empty_text_share": 0.09176529421570262,
+ "short_text_share": {
+  "<= 3 kata": 0.10218369728288049,
+  "<= 10 kata": 0.12602100350058343,
+  "<= 20 kata": 0.15844307384564094
+ },
+ "duplicate_text_share": 0.10618436406067679,
+ "duplicate_title_share": 0.0022503750625104185,
+ "n_products": 11998,
+ "n_stores": 6069,
+ "_meta": {
+  "dataset_id": "pilot_toys",
+  "source_fingerprint": "c2f3dbe83a4ef7c5b02743e4577f263a56b272c280abf023d5665b0c016d014e",
+  "split_sha256": "f66cd55bd2ab08abd40445bd8c66f8fe8778c9f00df3b73c3db599e7ae47f369",
+  "run_ids": {},
+  "pilot": true,
+  "analysis_config": {
+   "probe": {
+    "l2": 0.001,
+    "max_iter": 300,
+    "modality_sets": [
+     [
+      "image"
+     ],
+     [
+      "title"
+     ],
+     [
+      "text"
+     ],
+     [
+      "image",
+      "title"
+     ],
+     [
+      "image",
+      "text"
+     ],
+     [
+      "title",
+      "text"
+     ],
+     [
+      "image",
+      "title",
+      "text"
+     ]
+    ],
+    "pca_dims": [
+     8,
+     16,
+     32,
+     64,
+     128,
+     256,
+     512,
+     768
+    ]
+   },
+   "embedding": {
+    "pca_subsample": 20000,
+    "cka_subsample": 10000
+   },
+   "router": {
+    "margin_thresholds": [
+     0.01,
+     0.05
+    ]
+   },
+   "metrics": {
+    "ece_bins": 15
+   },
+   "latency": {
+    "warmup": 10,
+    "repeats": 50,
+    "batch_sizes": [
+     1,
+     256
+    ],
+    "devices": [
+     "cuda",
+     "cpu"
+    ],
+    "encoder_batch_sizes": [
+     1,
+     32
+    ],
+    "encoder_samples": 64
+   },
+   "seed": 0
+  },
+  "seconds": 0.15774297714233398,
+  "device": "cuda",
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5090"
+ }
+}

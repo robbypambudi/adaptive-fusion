@@ -110,7 +110,9 @@ def train_fusion_model(
 
     seed_everything(seed)
     input_dims = {name: arr.shape[1] for name, arr in features.items()}
-    model = build_model(method, input_dims, cfg).to(device)  # biner (head 2 kelas)
+    # Jumlah kelas dari himpunan label (bukan dari indeks latih), minimal 2 (biner).
+    n_classes = max(int(np.max(y)) + 1, 2)
+    model = build_model(method, input_dims, cfg, n_classes).to(device)
 
     x_opt = to_tensors(features, optimizer_idx, device)
     y_opt = torch.as_tensor(y[optimizer_idx], device=device)

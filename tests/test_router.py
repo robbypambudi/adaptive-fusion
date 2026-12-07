@@ -165,3 +165,38 @@ def test_select_per_sample_and_mcnemar():
     assert (res["b"], res["c"]) == (6, 2)
     assert res["p_value"] == pytest.approx(2 * (1 + 8 + 28) / 256)
     assert mcnemar_exact(a, a)["p_value"] == 1.0
+
+
+def test_classification_metrics_binary_and_multiclass():
+    from adaptive_fusion.router.metrics import classification_metrics
+
+    y = np.array([0, 1, 1, 0])
+    p1 = np.array([0.2, 0.8, 0.4, 0.3])
+    a = classification_metrics(y, (p1 >= 0.5).astype(int), p1)
+    b = classification_metrics(y, (p1 >= 0.5).astype(int), np.stack([1 - p1, p1], 1))
+    assert a == b and a["roc_auc"] == 1.0
+    y3 = np.array([0, 1, 2, 2, 1, 0])
+    prob = np.eye(3)[[0, 1, 2, 1, 1, 0]] * 0.7 + 0.1
+    m = classification_metrics(y3, prob.argmax(1), prob)
+    assert m["accuracy"] == pytest.approx(5 / 6)
+    assert m["roc_auc"] is not None and 0 < m["f1"] <= 1
+    # select_per_sample pada array 3-D [n_methods, n, C]
+    vals = np.stack([prob, prob[::-1]])
+    np.testing.assert_array_equal(
+        select_per_sample(vals, np.array([1, 0, 0, 0, 0, 0]))[0], prob[-1]
+    )
+
+
+def test_classification_metrics_multiclass_matches_sklearn_and_missing_class():
+    from sklearn.metrics import f1_score
+
+    from adaptive_fusion.router.metrics import classification_metrics
+
+    rng = np.random.default_rng(0)
+    prob = rng.dirichlet(np.ones(4), size=40)
+    y = rng.integers(0, 4, 40)
+    m = classification_metrics(y, prob.argmax(1), prob)
+    assert m["f1"] == pytest.approx(f1_score(y, prob.argmax(1), average="macro", labels=range(4)))
+    assert m["average"] == "macro"
+    y3 = np.where(y == 3, 0, y)  # kelas 3 absen di y_true → AUC tidak dihitung
+    assert classification_metrics(y3, prob.argmax(1), prob)["roc_auc"] is None

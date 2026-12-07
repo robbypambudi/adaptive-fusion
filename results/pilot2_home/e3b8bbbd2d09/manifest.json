@@ -1,0 +1,34 @@
+{
+  "files": {
+    "confidences": {
+      "path": "data/processed/pilot2_home/e3b8bbbd2d09/router/seed42/confidences.npz",
+      "sha256": "3d6edd37c2c112ad7f7ccfb90fe6a4314864c91e6171e17fc9e899f1fa4fdeac"
+    }
+  },
+  "identity": {
+    "config_sha256": "8b61a42b9bbd2c614e72eaa162bd374d944e5a9a2fdb971ba79f12dca52aac5f",
+    "dataset_id": "pilot2_home",
+    "run_id": "e3b8bbbd2d09",
+    "seed": 42,
+    "source_fingerprint": "0f0d5c29ed1171e6a28f73bc452df20bc60a7a58e1d24d9dae2ad77e6e2d2d2d",
+    "split_sha256": "1551d997c40b7e2406950daa1ef3e997c15883135f20c8265bfb19e7edb53314",
+    "stage": "oof",
+    "upstream": {
+      "full": "808fa793f2c4"
+    }
+  },
+  "inputs": {
+    "checkpoint_concat": {
+      "path": "checkpoints/pilot2_home/808fa793f2c4/full/concat_seed42.pt",
+      "sha256": "709e94900f4c4490471b2a7f655264f494cd111bae5edeeb4f5de375165bd0bf"
+    },
+    "checkpoint_cross_attn": {
+      "path": "checkpoints/pilot2_home/808fa793f2c4/full/cross_attn_seed42.pt",
+      "sha256": "16c1145ab04b0e9fd51d393930eb40c1ebe42fa4900f230a3dea223bae89dfd0"
+    },
+    "checkpoint_mean": {
+      "path": "checkpoints/pilot2_home/808fa793f2c4/full/mean_seed42.pt",
+      "sha256": "f4e1f5ac33877720c3e0faa09ce9e74c514fa6d3b6a6960e586fbf3a8b43bf34"
+    }
+  }
+}

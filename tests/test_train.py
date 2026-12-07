@@ -62,3 +62,27 @@ def test_same_seed_same_model():
         a.model.state_dict().items(), b.model.state_dict().items(), strict=True
     ):
         torch.testing.assert_close(va, vb, msg=ka)
+
+
+def test_training_multiclass_head():
+    rng = np.random.default_rng(1)
+    n = 90
+    y = np.arange(n) % 3
+    features = {
+        "image": (rng.normal(size=(n, 6)) + 3 * np.eye(3)[y] @ rng.normal(size=(3, 6))).astype(
+            np.float32
+        ),
+        "text": rng.normal(size=(n, 4)).astype(np.float32),
+        "title": rng.normal(size=(n, 5)).astype(np.float32),
+    }
+    tm = train_fusion_model(
+        "concat", features, y.astype(np.int64), np.arange(70), np.arange(70, 90), SMALL, 0, CPU
+    )
+    probs = predict_proba(tm.model, features, np.arange(70, 90), CPU)
+    assert probs.shape == (20, 3)
+    # Kelas tertinggi tidak ada di indeks optimizer: head tetap 3 kelas (n_classes dari y penuh)
+    opt = np.flatnonzero(y[:70] != 2)
+    tm2 = train_fusion_model(
+        "mean", features, y.astype(np.int64), opt, np.arange(70, 90), SMALL, 0, CPU
+    )
+    assert predict_proba(tm2.model, features, np.arange(70, 90), CPU).shape == (20, 3)

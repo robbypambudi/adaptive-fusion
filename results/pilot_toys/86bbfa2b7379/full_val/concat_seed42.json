@@ -1,0 +1,21 @@
+{
+  "best_epoch": 1,
+  "best_val_loss": 1.0019150972366333,
+  "dataset_id": "pilot_toys",
+  "epochs_run": 300,
+  "method": "concat",
+  "n_optimizer": 7678,
+  "n_selection": 1920,
+  "notebook_reference_best_val_loss": null,
+  "run_id": "86bbfa2b7379",
+  "seed": 42,
+  "val": {
+    "accuracy": 0.6817708333333333,
+    "f1": 0.5617131406380671,
+    "n": 1920,
+    "n_correct": 1309,
+    "precision": 0.6168767208926507,
+    "recall": 0.5620447648615546,
+    "roc_auc": 0.9590959664841054
+  }
+}

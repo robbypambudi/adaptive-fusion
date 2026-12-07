@@ -126,3 +126,22 @@ def test_extract_from_zip_checks_duplicates_and_existing_content(tmp_path):
         zf.write(tmp_path / "src" / "image.npy", "lain/image.npy")
     with pytest.raises(ValueError, match="ganda"):
         extract_from_zip(zpath, cfg)
+
+
+def test_label_column_multiclass(tmp_path):
+    """``label_column``: label 0..C-1 dari CSV, n_classes ikut, fingerprint berubah."""
+    write_synthetic_raw(tmp_path / "raw")
+    csv = tmp_path / "raw" / "subset.csv"
+    df = pd.read_csv(csv, index_col=0)
+    df["cat"] = np.arange(len(df)) % 4
+    df.to_csv(csv)
+    cfg = synthetic_config(tmp_path)
+    binary = load_amazon(cfg)
+    multi = load_amazon(replace(cfg, label_column="cat"))
+    assert binary.n_classes == 2 and multi.n_classes == 4
+    np.testing.assert_array_equal(multi.y, (np.arange(60) % 4)[multi.source_row])
+    assert multi.source_fingerprint != binary.source_fingerprint
+    df["cat"] = np.where(df["cat"] == 2, 3, df["cat"])  # celah: kelas 2 kosong
+    df.to_csv(csv)
+    with pytest.raises(ValueError, match="tanpa celah"):
+        load_amazon(replace(cfg, label_column="cat"))

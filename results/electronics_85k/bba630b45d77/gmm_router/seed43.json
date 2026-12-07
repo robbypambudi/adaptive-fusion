@@ -1,0 +1,160 @@
+{
+  "checkpoints": {
+    "concat": {
+      "path": "checkpoints/electronics_85k/6276fbadf0f6/full/concat_seed43.pt",
+      "sha256": "45c5150428e78942838d32a2d9c5a6fd134a4180e07c8c1eefb0eaa10c4435c7"
+    },
+    "cross_attn": {
+      "path": "checkpoints/electronics_85k/6276fbadf0f6/full/cross_attn_seed43.pt",
+      "sha256": "1712ba9fcfcd7bf61322ddaeefbdf575586d99cec8e2945596d571cc718ff38e"
+    },
+    "mean": {
+      "path": "checkpoints/electronics_85k/6276fbadf0f6/full/mean_seed43.pt",
+      "sha256": "985c487585d8bfa53a3b7575bf6d932ae870051d8b292da46924b02a778fb508"
+    }
+  },
+  "code_fingerprint": "981bb7ec3267b3df2ac190230badc05334883192b328f5fb602fc0926acb8d04",
+  "config_sha256": {
+    "full": "5aa5ce2e27632239b71402a2b9fd632d7ae09edd4a933476f9b6a7abf3676b1e",
+    "oof": "4f9998a23394e0409ccbc7a0aba73025c41a5106435aff97ddd64cbbaee456fc",
+    "select": "b4604df7727427bff12f920b587ae2f2c4afaaf41fb971fb51b407773a836e15",
+    "test": "19e7038d47c2dc50bdb2ef025d5f5aef51d35a2079e37d1a1bbff950cba2f39b"
+  },
+  "dataset_id": "electronics_85k",
+  "environment": {
+    "device": "cuda",
+    "torch": "2.15.0+cu132"
+  },
+  "run_id": "bba630b45d77",
+  "seed": 43,
+  "selected": {
+    "gmm": {
+      "covariance_type": "diag",
+      "n_components": 2,
+      "pca_dim": 16
+    },
+    "router": {
+      "class_weight": "none",
+      "dropout": 0.1,
+      "hidden": 16,
+      "lr": 0.01,
+      "max_epochs": 200,
+      "patience": 20,
+      "weight_decay": 0.0001
+    },
+    "rule": "max val_dynamic_acc; seri -> K terkecil -> urutan grid"
+  },
+  "source_fingerprint": "f4d14bd75a01a59410c66bf29bd9736a86bb76d4781ab3051cb9efaf0306faa6",
+  "split_sha256": "9ace1f53ad72f040a8fb5f0f209fa84b8924f939c0b1ca0482fcc12b098245e2",
+  "test": {
+    "changed_vs_best_global": {
+      "predictions": 0,
+      "routes": 0
+    },
+    "dynamic": {
+      "accuracy": 0.953251067869008,
+      "f1": 0.9689347946069542,
+      "n": 16856,
+      "n_correct": 16068,
+      "precision": 0.9678664251397968,
+      "recall": 0.9700055252979715,
+      "roc_auc": 0.9849853623622901
+    },
+    "global": {
+      "concat": {
+        "accuracy": 0.950344091124822,
+        "f1": 0.9666865671641791,
+        "n": 16856,
+        "n_correct": 16019,
+        "precision": 0.9749518304431599,
+        "recall": 0.9585602652143026,
+        "roc_auc": 0.9853666887968906
+      },
+      "cross_attn": {
+        "accuracy": 0.953251067869008,
+        "f1": 0.9689347946069542,
+        "n": 16856,
+        "n_correct": 16068,
+        "precision": 0.9678664251397968,
+        "recall": 0.9700055252979715,
+        "roc_auc": 0.9849853623622901
+      },
+      "mean": {
+        "accuracy": 0.952420503084955,
+        "f1": 0.9682903684959671,
+        "n": 16856,
+        "n_correct": 16054,
+        "precision": 0.970054662124693,
+        "recall": 0.9665324808587892,
+        "roc_auc": 0.9850705163113738
+      }
+    },
+    "majority_router": {
+      "accuracy": 0.953251067869008,
+      "f1": 0.9689347946069542,
+      "method": "cross_attn",
+      "n": 16856,
+      "n_correct": 16068,
+      "precision": 0.9678664251397968,
+      "recall": 0.9700055252979715,
+      "roc_auc": 0.9849853623622901
+    },
+    "mcnemar_vs_best_global": {
+      "b": 0,
+      "best_global_by_val": "cross_attn",
+      "c": 0,
+      "p_value": 1.0
+    },
+    "oracle": {
+      "accuracy": 0.9622686283815852,
+      "n_correct": 16220,
+      "note": "batas atas; memakai label test, hanya referensi"
+    },
+    "random_router": {
+      "accuracy": 0.9516492643569056,
+      "f1": 0.9677214939205513,
+      "n": 16856,
+      "n_correct": 16041,
+      "precision": 0.9711446740858506,
+      "recall": 0.9643223616702187,
+      "roc_auc": 0.9842230111231947
+    },
+    "router_acc": 0.6172282866635026,
+    "router_label_counts": {
+      "concat": 5068,
+      "cross_attn": 10404,
+      "mean": 1384
+    },
+    "routing_counts": {
+      "concat": 0,
+      "cross_attn": 16856,
+      "mean": 0
+    }
+  },
+  "upstream": {
+    "full": "6276fbadf0f6",
+    "oof": "142150e9ec8a",
+    "select": "1897cce9dccf"
+  },
+  "val": {
+    "dynamic_acc": 0.9559477899733017,
+    "global_acc": {
+      "concat": 0.9528329872441412,
+      "cross_attn": 0.9559477899733017,
+      "mean": 0.9540937407297538
+    },
+    "majority_router": {
+      "dynamic_acc": 0.9559477899733017,
+      "method": "cross_attn",
+      "router_acc": 0.61880747552655
+    },
+    "n": 13484,
+    "router_acc": 0.61880747552655,
+    "router_acc_independent_expectation": 0.61880747552655,
+    "routing_counts": {
+      "concat": 0,
+      "cross_attn": 13484,
+      "mean": 0
+    }
+  }
+}

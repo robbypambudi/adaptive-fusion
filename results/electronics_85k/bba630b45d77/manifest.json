@@ -1,0 +1,52 @@
+{
+  "files": {
+    "result": {
+      "path": "results/electronics_85k/bba630b45d77/gmm_router/seed43.json",
+      "sha256": "ecb09dfda995524ad55cffc92ff8a0f44f4b2ddd36440ba4de404b234692aee0"
+    }
+  },
+  "identity": {
+    "config_sha256": "6b3b5e16c236909e1e56fdee7f1bd75d06d4d8ff86e8b1a75881ff40951bbe6b",
+    "dataset_id": "electronics_85k",
+    "run_id": "bba630b45d77",
+    "seed": 43,
+    "source_fingerprint": "f4d14bd75a01a59410c66bf29bd9736a86bb76d4781ab3051cb9efaf0306faa6",
+    "split_sha256": "9ace1f53ad72f040a8fb5f0f209fa84b8924f939c0b1ca0482fcc12b098245e2",
+    "stage": "test",
+    "upstream": {
+      "full": "6276fbadf0f6",
+      "oof": "142150e9ec8a",
+      "select": "1897cce9dccf"
+    }
+  },
+  "inputs": {
+    "checkpoint_concat": {
+      "path": "checkpoints/electronics_85k/6276fbadf0f6/full/concat_seed43.pt",
+      "sha256": "45c5150428e78942838d32a2d9c5a6fd134a4180e07c8c1eefb0eaa10c4435c7"
+    },
+    "checkpoint_cross_attn": {
+      "path": "checkpoints/electronics_85k/6276fbadf0f6/full/cross_attn_seed43.pt",
+      "sha256": "1712ba9fcfcd7bf61322ddaeefbdf575586d99cec8e2945596d571cc718ff38e"
+    },
+    "checkpoint_mean": {
+      "path": "checkpoints/electronics_85k/6276fbadf0f6/full/mean_seed43.pt",
+      "sha256": "985c487585d8bfa53a3b7575bf6d932ae870051d8b292da46924b02a778fb508"
+    },
+    "confidences": {
+      "path": "data/processed/electronics_85k/142150e9ec8a/router/seed43/confidences.npz",
+      "sha256": "591691ac704435ae1471e09757ebeb2019e5ffa8fefa5af4c295f46ab7ef9c06"
+    },
+    "featurizer": {
+      "path": "data/processed/electronics_85k/1897cce9dccf/router_model/seed43/featurizer.pkl",
+      "sha256": "2c7cbedc9a3a4a3e71ee05a04fe2230bb7173bf15dd53ce1a83352fcbd26872d"
+    },
+    "router": {
+      "path": "data/processed/electronics_85k/1897cce9dccf/router_model/seed43/router.pt",
+      "sha256": "1f4ec828409624df239a442fa37bbd6f406722d5da7e84f4124c5848df00d49f"
+    },
+    "selection": {
+      "path": "results/electronics_85k/1897cce9dccf/router_selection/seed43.json",
+      "sha256": "09356e1cd9bacab280380b5bf42933167c666fa9a94c929b2845077a3a3e1c1f"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "best_epoch": 2,
+  "best_val_loss": 0.12069382518529892,
+  "dataset_id": "electronics_85k",
+  "epochs_run": 300,
+  "method": "mean",
+  "n_optimizer": 53936,
+  "n_selection": 13484,
+  "notebook_reference_best_val_loss": null,
+  "run_id": "62369399c869",
+  "seed": 44,
+  "val": {
+    "accuracy": 0.9555769801245921,
+    "f1": 0.9705810127203969,
+    "n": 13484,
+    "n_correct": 12885,
+    "precision": 0.9662624682182671,
+    "recall": 0.9749383325111002,
+    "roc_auc": 0.987547299277019
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "files": {
+    "result": {
+      "path": "results/clothing_85k/9a29bfbbbac1/gmm_router/seed43.json",
+      "sha256": "fb5f8c4f4c458e3fba0d1ac6a24a4f29eb36ec97d36e9d14b0b756ef8c821497"
+    }
+  },
+  "identity": {
+    "config_sha256": "6b3b5e16c236909e1e56fdee7f1bd75d06d4d8ff86e8b1a75881ff40951bbe6b",
+    "dataset_id": "clothing_85k",
+    "run_id": "9a29bfbbbac1",
+    "seed": 43,
+    "source_fingerprint": "f19ce40652edd8c57bf1d35df33d95673ef67d72fa128f0e642198148c589358",
+    "split_sha256": "e8388124a9d1b9c4d36b6c0cdb8e8cc4de2fa49fe2eb631dd613e03f8c486a00",
+    "stage": "test",
+    "upstream": {
+      "full": "3b240b0a6508",
+      "oof": "8a4cd72d4773",
+      "select": "ec2af3aec587"
+    }
+  },
+  "inputs": {
+    "checkpoint_concat": {
+      "path": "checkpoints/clothing_85k/3b240b0a6508/full/concat_seed43.pt",
+      "sha256": "7aa8a6c6d17d5d2b9380e64fa949c4e55167529cf0f36aaa72851ecfcb7bb1d7"
+    },
+    "checkpoint_cross_attn": {
+      "path": "checkpoints/clothing_85k/3b240b0a6508/full/cross_attn_seed43.pt",
+      "sha256": "4978924c34da74f96cbd1a2e71dd12e4e42fcab76eb6ce8480d94377df5234e3"
+    },
+    "checkpoint_mean": {
+      "path": "checkpoints/clothing_85k/3b240b0a6508/full/mean_seed43.pt",
+      "sha256": "1a8628c6f7cd752cd64c8bf281999b9db3f44aca207797c65a336263945ffcf6"
+    },
+    "confidences": {
+      "path": "data/processed/clothing_85k/8a4cd72d4773/router/seed43/confidences.npz",
+      "sha256": "d06da91e6b443f2bce197f3ba89932a2cecae63ad189fdfd5fb0a07b4cc774c2"
+    },
+    "featurizer": {
+      "path": "data/processed/clothing_85k/ec2af3aec587/router_model/seed43/featurizer.pkl",
+      "sha256": "d78a3b78b209d9576ff1f29427111b0e0bd67b54fb0622f2c1f18c9d74d8bd04"
+    },
+    "router": {
+      "path": "data/processed/clothing_85k/ec2af3aec587/router_model/seed43/router.pt",
+      "sha256": "284fa42bff36a02b17420b16805a604a37012f158705676f3d0bfc6f07d3f3bf"
+    },
+    "selection": {
+      "path": "results/clothing_85k/ec2af3aec587/router_selection/seed43.json",
+      "sha256": "9fce57345d35db49729b0f4b00b5e98cb2223aac265c1b8924f2489c897cd4b9"
+    }
+  }
+}

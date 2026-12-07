@@ -398,3 +398,164 @@ def test_feature_builder_resume_keeps_text_inputs_identical(tmp_path, monkeypatc
     assert fresh == resumed
     assert fresh["call0"] == [r["title"] for r in reviews]
     assert fresh["call1"] == [r["text"] for r in reviews]
+
+
+def _write_jsonl(path: Path, n: int, every: int = 3) -> list[dict]:
+    """JSONL kecil gaya Amazon 2023: setiap baris ke-``every`` punya gambar."""
+    rows = []
+    for i in range(n):
+        images = [{"small_image_url": f"u{i}"}] if i % every == 0 else []
+        # Teks berisi '"images": []' literal: di JSON jadi \"images\": [] dan tidak boleh
+        # terkena prefilter.
+        text = 'says "images": [] inside' if i == 0 else f"t{i}"
+        rows.append(
+            {"rating": 1 + i % 5, "title": f"T{i}", "text": text, "timestamp": i, "images": images}
+        )
+    path.write_text("".join(json.dumps(r) + "\n" for r in rows))
+    return rows
+
+
+def test_feature_builder_prefilter_matches_full_parse(tmp_path):
+    """Prefilter string memberi review bergambar yang sama dengan mem-parse semua baris."""
+    pytest.importorskip("requests")
+    builder = load_script("build_full_features")
+    src = tmp_path / "Cat.jsonl"
+    rows = _write_jsonl(src, 50)
+    # Variasi format: kunci tanpa spasi dan kunci hilang tetap di-parse dan disaring.
+    with open(src, "a") as f:
+        f.write('{"rating": 5, "title": "x", "text": "y", "timestamp": 1, "images":[]}\n')
+        f.write('{"rating": 5, "title": "x", "text": "y", "timestamp": 1}\n')
+    got = [r["title"] for r in builder.iter_image_reviews(src, "Cat")]
+    assert got == [r["title"] for r in rows if r["images"]]
+    assert got[0] == "T0"  # teks berisi '"images": []' tidak tersaring
+
+
+def test_feature_builder_sampling_is_seeded_subset(tmp_path):
+    """--sample-n: subset acak tanpa duplikat, urutan file, deterministik per seed."""
+    pytest.importorskip("requests")
+    builder = load_script("build_full_features")
+    src = tmp_path / "Cat.jsonl"
+    rows = _write_jsonl(src, 300)
+    with_img = [r for r in rows if r["images"]]
+    a, info = builder.read_image_reviews(src, "Cat", sample_n=40, sample_seed=42)
+    b, _ = builder.read_image_reviews(src, "Cat", sample_n=40, sample_seed=42)
+    c, _ = builder.read_image_reviews(src, "Cat", sample_n=40, sample_seed=43)
+    assert len(a) == 40 and a.equals(b) and not a["title"].equals(c["title"])
+    pos = a["source_image_pos"].to_numpy()
+    assert (np.diff(pos) > 0).all()
+    assert a["title"].tolist() == [with_img[k]["title"] for k in pos]
+    assert info["n_image_reviews"] == len(with_img) and info["sample_n"] == 40
+    with pytest.raises(ValueError):
+        builder.sample_positions(10, 11, 0)
+
+
+def test_feature_builder_resume_rejects_different_sample_args(tmp_path, monkeypatch):
+    """Build yang dilanjutkan dengan argumen sampling berbeda ditolak (bukan dicampur diam-diam)."""
+    pytest.importorskip("requests")
+    builder = load_script("build_full_features")
+    src = tmp_path / "Cat.jsonl"
+    _write_jsonl(src, 60)
+    out = tmp_path / "out"
+    monkeypatch.setattr(builder, "download_images", lambda urls, d, w: {"ok": len(urls)})
+    monkeypatch.setattr(
+        builder, "encode_images", lambda n, d, dev, b: np.zeros((n, 768), np.float32)
+    )
+    monkeypatch.setattr(builder, "encode_texts", lambda t, d: np.zeros((len(t), 768), np.float32))
+    base = ["x", "--jsonl", str(src), "--category", "Cat", "--prefix", "cat", "--out", str(out)]
+    monkeypatch.setattr(sys, "argv", [*base, "--sample-n", "8"])
+    builder.main()
+    assert (out / "cat.csv").exists() and (out / "cat_image_emb.npy").exists()
+    info = json.loads((out / "sample_info.json").read_text())
+    assert info["sample_n"] == 8 and len(info["source_sha256"]) == 64
+    monkeypatch.setattr(sys, "argv", [*base, "--sample-n", "8", "--sample-seed", "1"])
+    with pytest.raises(ValueError, match="tidak cocok"):
+        builder.main()
+    other = tmp_path / "Other.jsonl"
+    other.write_bytes(src.read_bytes())
+    other_argv = [*base, "--sample-n", "8"]
+    other_argv[2] = str(other)
+    monkeypatch.setattr(sys, "argv", other_argv)
+    with pytest.raises(ValueError, match="tidak cocok"):
+        builder.main()
+    (out / "sample_info.json").unlink()
+    monkeypatch.setattr(sys, "argv", [*base, "--sample-n", "8"])
+    with pytest.raises(ValueError, match="tidak ada"):
+        builder.main()
+
+
+def test_feature_builder_reads_gzip_like_plain(tmp_path):
+    pytest.importorskip("requests")
+    import gzip
+
+    builder = load_script("build_full_features")
+    plain = tmp_path / "Cat.jsonl"
+    _write_jsonl(plain, 40)
+    gz = tmp_path / "Cat.jsonl.gz"
+    gz.write_bytes(gzip.compress(plain.read_bytes()))
+    a, _ = builder.read_image_reviews(plain, "Cat", sample_n=5, sample_seed=0)
+    b, _ = builder.read_image_reviews(gz, "Cat", sample_n=5, sample_seed=0)
+    assert a.equals(b)
+
+
+def test_feature_builder_rejects_source_growing_between_passes(tmp_path, monkeypatch):
+    """Temuan reviewer #1: file yang masih diunduh (membesar di antara lintasan) ditolak."""
+    pytest.importorskip("requests")
+    builder = load_script("build_full_features")
+    src = tmp_path / "Cat.jsonl"
+    _write_jsonl(src, 30)
+    real = builder.iter_image_reviews
+    calls = {"n": 0}
+
+    def growing(source, category):
+        calls["n"] += 1
+        if calls["n"] == 2:
+            with open(source, "a") as f:
+                f.write(
+                    json.dumps(
+                        {
+                            "rating": 5,
+                            "title": "new",
+                            "text": "x",
+                            "timestamp": 0,
+                            "images": [{"small_image_url": "z"}],
+                        }
+                    )
+                    + "\n"
+                )
+        yield from real(source, category)
+
+    monkeypatch.setattr(builder, "iter_image_reviews", growing)
+    with pytest.raises(RuntimeError, match="berubah"):
+        builder.read_image_reviews(src, "Cat", sample_n=3, sample_seed=0)
+
+
+def test_feature_builder_checks_expected_sha_and_keeps_appliances_columns(tmp_path, monkeypatch):
+    pytest.importorskip("requests")
+    import zipfile
+
+    builder = load_script("build_full_features")
+    zip_path = tmp_path / "src.zip"
+    src = tmp_path / "Appliances.jsonl"
+    _write_jsonl(src, 12)
+    with zipfile.ZipFile(zip_path, "w") as zf:
+        zf.write(src, "raw/Appliances.jsonl")
+    monkeypatch.setattr(builder, "download_images", lambda urls, d, w: {"ok": len(urls)})
+    monkeypatch.setattr(
+        builder, "encode_images", lambda n, d, dev, b: np.zeros((n, 768), np.float32)
+    )
+    monkeypatch.setattr(builder, "encode_texts", lambda t, d: np.zeros((len(t), 768), np.float32))
+    out = tmp_path / "out"
+    argv = ["x", "--zip", str(zip_path), "--out", str(out)]
+    monkeypatch.setattr(sys, "argv", [*argv, "--expected-sha256", "0" * 64])
+    with pytest.raises(ValueError, match="expected-sha256"):
+        builder.main()
+    assert not (out / "appliances.csv").exists()
+    monkeypatch.setattr(sys, "argv", argv)
+    builder.main()
+    header = (out / "appliances.csv").read_text().splitlines()[0].split(",")
+    assert header == ["", *builder.COLUMNS]
+    assert sorted(p.name for p in out.glob("appliances_*_emb.npy")) == [
+        "appliances_image_emb.npy",
+        "appliances_text_emb.npy",
+        "appliances_title_emb.npy",
+    ]

@@ -1,0 +1,47 @@
+{
+  "files": {
+    "featurizer": {
+      "path": "data/processed/pilot2_home/25736d7cf4b6/router_model/seed42/featurizer.pkl",
+      "sha256": "55eb8d73a5804728af573a408ba58d2f89d33da90ae824fa7f8a2ec45f9484e4"
+    },
+    "router": {
+      "path": "data/processed/pilot2_home/25736d7cf4b6/router_model/seed42/router.pt",
+      "sha256": "b984b1104c3048ab2c9bfed5b9e28c419e815e475fd93ac5b3e3de2ea9323334"
+    },
+    "selection": {
+      "path": "results/pilot2_home/25736d7cf4b6/router_selection/seed42.json",
+      "sha256": "40fe736eb32a6ae6690329f502d68224f6198c747ff97bd246f53c3309c555f0"
+    }
+  },
+  "identity": {
+    "config_sha256": "fa1fa3126efa4a62f4cc95a156e3c1d07bf82e2aa0164a40f79d98c4b05c3870",
+    "dataset_id": "pilot2_home",
+    "run_id": "25736d7cf4b6",
+    "seed": 42,
+    "source_fingerprint": "0f0d5c29ed1171e6a28f73bc452df20bc60a7a58e1d24d9dae2ad77e6e2d2d2d",
+    "split_sha256": "1551d997c40b7e2406950daa1ef3e997c15883135f20c8265bfb19e7edb53314",
+    "stage": "select",
+    "upstream": {
+      "full": "808fa793f2c4",
+      "oof": "e3b8bbbd2d09"
+    }
+  },
+  "inputs": {
+    "checkpoint_concat": {
+      "path": "checkpoints/pilot2_home/808fa793f2c4/full/concat_seed42.pt",
+      "sha256": "709e94900f4c4490471b2a7f655264f494cd111bae5edeeb4f5de375165bd0bf"
+    },
+    "checkpoint_cross_attn": {
+      "path": "checkpoints/pilot2_home/808fa793f2c4/full/cross_attn_seed42.pt",
+      "sha256": "16c1145ab04b0e9fd51d393930eb40c1ebe42fa4900f230a3dea223bae89dfd0"
+    },
+    "checkpoint_mean": {
+      "path": "checkpoints/pilot2_home/808fa793f2c4/full/mean_seed42.pt",
+      "sha256": "f4e1f5ac33877720c3e0faa09ce9e74c514fa6d3b6a6960e586fbf3a8b43bf34"
+    },
+    "confidences": {
+      "path": "data/processed/pilot2_home/e3b8bbbd2d09/router/seed42/confidences.npz",
+      "sha256": "3d6edd37c2c112ad7f7ccfb90fe6a4314864c91e6171e17fc9e899f1fa4fdeac"
+    }
+  }
+}

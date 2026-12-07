@@ -1,0 +1,39 @@
+{
+  "files": {
+    "checkpoint_concat": {
+      "path": "checkpoints/pilot2_sports/e32a181dfc82/full/concat_seed42.pt",
+      "sha256": "e76ed21268ec2e9ba38bc45288bd2bb6bf149dc33c1a0a699a8da58315578770"
+    },
+    "checkpoint_cross_attn": {
+      "path": "checkpoints/pilot2_sports/e32a181dfc82/full/cross_attn_seed42.pt",
+      "sha256": "967d161a36a2b3586bc1c077f11026b2b684ba0f9bf9fd561162589c6e0fd761"
+    },
+    "checkpoint_mean": {
+      "path": "checkpoints/pilot2_sports/e32a181dfc82/full/mean_seed42.pt",
+      "sha256": "b3bb739dd1ad994c13012254f46f260c7daf4371ea3b281705ee88d7b0d3f303"
+    },
+    "val_concat": {
+      "path": "results/pilot2_sports/e32a181dfc82/full_val/concat_seed42.json",
+      "sha256": "ab2c065b77c21e6b73718ade46b9a9eb298e8106b87ad237cc5db82e56c7d6c6"
+    },
+    "val_cross_attn": {
+      "path": "results/pilot2_sports/e32a181dfc82/full_val/cross_attn_seed42.json",
+      "sha256": "cb1aac0b051273367ed78e546340354d11179e1d969ebf2cacabf2b35d4614a9"
+    },
+    "val_mean": {
+      "path": "results/pilot2_sports/e32a181dfc82/full_val/mean_seed42.json",
+      "sha256": "cfe578e9c845f6cdbf820c5c00150e885f69e885278c5da54f5f4fb01fc9f102"
+    }
+  },
+  "identity": {
+    "config_sha256": "b7f9dcdcc61042bd7fdfd99e1b0910077ec08bb4f015b9e9574d0946c3c5e58b",
+    "dataset_id": "pilot2_sports",
+    "run_id": "e32a181dfc82",
+    "seed": 42,
+    "source_fingerprint": "19af1c6dc7f5a27153cade18876f74e1a4ac9250cf2ee1d15934ef2a77573449",
+    "split_sha256": "0261bebe6b3422f4da415ba13b97f2897565564719e2d4767f7bfa7a91ee3476",
+    "stage": "full",
+    "upstream": {}
+  },
+  "inputs": {}
+}

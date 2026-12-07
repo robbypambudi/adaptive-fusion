@@ -1,0 +1,30 @@
+# Fase A (docs/rencana-riset-lanjutan.md): diagnosis mengapa Dynamic tidak menang.
+# Semua nilai tetap (tidak dituning); probe dipakai sebagai alat ukur, bukan model yang dilaporkan.
+probe:
+  l2: 1.0e-3           # regularisasi L2 regresi logistik (rata-rata loss + l2 * ||W||^2)
+  max_iter: 300        # iterasi LBFGS full-batch
+  modality_sets:       # ablation modalitas (arahan no. 3)
+    - [image]
+    - [title]
+    - [text]
+    - [image, title]
+    - [image, text]
+    - [title, text]
+    - [image, title, text]
+  pca_dims: [8, 16, 32, 64, 128, 256, 512, 768]   # ukuran embedding (arahan no. 5)
+embedding:
+  pca_subsample: 20000   # sampel train untuk spektrum PCA & CKA
+  cka_subsample: 10000
+router:
+  margin_thresholds: [0.01, 0.05]
+metrics:
+  ece_bins: 15
+latency:
+  warmup: 10
+  repeats: 50
+  batch_sizes: [1, 256]
+  devices: [cuda, cpu]
+  cpu_threads: 1       # thread BLAS & torch saat mengukur latensi (review: hindari kontensi)
+  encoder_batch_sizes: [1, 32]
+  encoder_samples: 64
+seed: 0

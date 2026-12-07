@@ -1,0 +1,20 @@
+# Amazon Reviews 2023, kategori Electronics: SAMPEL ACAK 84.949 review bergambar
+# (sama dengan jumlah baris appliances_full dan clothing_85k); jumlah total review bergambar tercatat
+# di raw_dir/sample_info.json. Keputusan pengguna 2026-11-26 (docs/keputusan-gmm-router.md).
+# Dibangun dengan scripts/build_full_features.py (--sample-n 84949 --sample-seed 42).
+# Sumber: huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023
+#   raw/review_categories/Electronics.jsonl
+# Sampel valid = baris yang gambarnya berhasil diunduh & di-encode.
+dataset_id: electronics_85k
+raw_dir: data/raw/amazon_review_2023_electronics_85k
+processed_dir: data/processed
+subset_csv: electronics.csv
+embeddings:
+  image: electronics_image_emb.npy
+  title: electronics_title_emb.npy
+  text: electronics_text_emb.npy
+label_min_rating: 4.0
+split:
+  seed: 42
+  test_size: 0.2
+  val_size: 0.2

@@ -1,0 +1,39 @@
+{
+  "files": {
+    "checkpoint_concat": {
+      "path": "checkpoints/pilot2_toys/6fc35fafec77/full/concat_seed42.pt",
+      "sha256": "8a15566daf2cb35e0be32212e1950172ceb667a6decd938039cf51090a463f2e"
+    },
+    "checkpoint_cross_attn": {
+      "path": "checkpoints/pilot2_toys/6fc35fafec77/full/cross_attn_seed42.pt",
+      "sha256": "1b20b113516c5348f03e46e74017f9bb6222f65a806b7dce08bd24a54b8400a6"
+    },
+    "checkpoint_mean": {
+      "path": "checkpoints/pilot2_toys/6fc35fafec77/full/mean_seed42.pt",
+      "sha256": "8632de353d84a9dafef70b4ae35ca8a167016056d6b616cee7f5697305edb348"
+    },
+    "val_concat": {
+      "path": "results/pilot2_toys/6fc35fafec77/full_val/concat_seed42.json",
+      "sha256": "81f756d972025e719935a41fb6009a161a71c431c66dcadcf4b86fade5572b46"
+    },
+    "val_cross_attn": {
+      "path": "results/pilot2_toys/6fc35fafec77/full_val/cross_attn_seed42.json",
+      "sha256": "8bea5aba9fa792a4b3f2418d4ac7ee37ff0e2dc826cbcac703a2cc1543543d29"
+    },
+    "val_mean": {
+      "path": "results/pilot2_toys/6fc35fafec77/full_val/mean_seed42.json",
+      "sha256": "0c7443f1b627682504637ec34fa4b7fac22475bb75047944b915fc83c2fac447"
+    }
+  },
+  "identity": {
+    "config_sha256": "b7f9dcdcc61042bd7fdfd99e1b0910077ec08bb4f015b9e9574d0946c3c5e58b",
+    "dataset_id": "pilot2_toys",
+    "run_id": "6fc35fafec77",
+    "seed": 42,
+    "source_fingerprint": "398562c05bbb1c41afd8c2f29f3305f7ed28250b8159eb4682daf8c821c0eac5",
+    "split_sha256": "129e44da0f791e3c586237b2f8885bbde24bf4f69ce47ee0902091a49fda7bd8",
+    "stage": "full",
+    "upstream": {}
+  },
+  "inputs": {}
+}

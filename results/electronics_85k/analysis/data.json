@@ -1,0 +1,177 @@
+{
+ "n_csv": 84949,
+ "n_valid": 84276,
+ "rating_counts": {
+  "1.0": 11806,
+  "2.0": 4238,
+  "3.0": 4890,
+  "4.0": 9413,
+  "5.0": 53929
+ },
+ "label_pos_share": 0.7516018795386586,
+ "split_sizes": {
+  "train": 53936,
+  "val": 13484,
+  "test": 16856
+ },
+ "split_pos_share": {
+  "train": 0.7515944823494513,
+  "val": 0.7516315633343221,
+  "test": 0.7516018035121025
+ },
+ "title_words": {
+  "mean": 5.078183587260905,
+  "p5": 1.0,
+  "p25": 2.0,
+  "p50": 4.0,
+  "p75": 7.0,
+  "p95": 12.0
+ },
+ "text_words": {
+  "mean": 82.22226968531966,
+  "p5": 4.0,
+  "p25": 21.0,
+  "p50": 46.0,
+  "p75": 96.0,
+  "p95": 274.0
+ },
+ "text_words_by_label": {
+  "0": {
+   "mean": 81.54485525938664,
+   "p5": 7.0,
+   "p25": 25.0,
+   "p50": 49.0,
+   "p75": 96.0,
+   "p95": 259.0
+  },
+  "1": {
+   "mean": 82.44614947428246,
+   "p5": 4.0,
+   "p25": 20.0,
+   "p50": 45.0,
+   "p75": 97.0,
+   "p95": 279.0
+  }
+ },
+ "text_words_by_rating": {
+  "1.0": 41.0,
+  "2.0": 59.0,
+  "3.0": 67.0,
+  "4.0": 74.0,
+  "5.0": 42.0
+ },
+ "short_text_share": {
+  "<= 3 kata": 0.04201670701029949,
+  "<= 10 kata": 0.1218259053585837,
+  "<= 20 kata": 0.2428330722862974
+ },
+ "n_products": 52324,
+ "n_users": 80637,
+ "reviews_per_product": {
+  "mean": 1.6106566776240347,
+  "p5": 1.0,
+  "p25": 1.0,
+  "p50": 1.0,
+  "p75": 1.0,
+  "p95": 4.0
+ },
+ "duplicate_text_share": 0.029581375480563863,
+ "rating3_share": 0.058023636622525986,
+ "images_per_review": {
+  "mean": 1.8875599221605202,
+  "p5": 1.0,
+  "p25": 1.0,
+  "p50": 1.0,
+  "p75": 2.0,
+  "p95": 5.0
+ },
+ "_meta": {
+  "dataset_id": "electronics_85k",
+  "source_fingerprint": "f4d14bd75a01a59410c66bf29bd9736a86bb76d4781ab3051cb9efaf0306faa6",
+  "split_sha256": "9ace1f53ad72f040a8fb5f0f209fa84b8924f939c0b1ca0482fcc12b098245e2",
+  "run_ids": {
+   "42": "b9c15c7efb1d",
+   "43": "bba630b45d77",
+   "44": "f314d4d96dab"
+  },
+  "analysis_config": {
+   "probe": {
+    "l2": 0.001,
+    "max_iter": 300,
+    "modality_sets": [
+     [
+      "image"
+     ],
+     [
+      "title"
+     ],
+     [
+      "text"
+     ],
+     [
+      "image",
+      "title"
+     ],
+     [
+      "image",
+      "text"
+     ],
+     [
+      "title",
+      "text"
+     ],
+     [
+      "image",
+      "title",
+      "text"
+     ]
+    ],
+    "pca_dims": [
+     8,
+     16,
+     32,
+     64,
+     128,
+     256,
+     512,
+     768
+    ]
+   },
+   "embedding": {
+    "pca_subsample": 20000,
+    "cka_subsample": 10000
+   },
+   "router": {
+    "margin_thresholds": [
+     0.01,
+     0.05
+    ]
+   },
+   "metrics": {
+    "ece_bins": 15
+   },
+   "latency": {
+    "warmup": 10,
+    "repeats": 50,
+    "batch_sizes": [
+     1,
+     256
+    ],
+    "devices": [
+     "cuda",
+     "cpu"
+    ],
+    "encoder_batch_sizes": [
+     1,
+     32
+    ],
+    "encoder_samples": 64
+   },
+   "seed": 0
+  },
+  "seconds": 0.7322301864624023,
+  "device": "cuda",
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5090"
+ }
+}

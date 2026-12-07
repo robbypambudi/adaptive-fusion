@@ -1,0 +1,39 @@
+{
+  "files": {
+    "checkpoint_concat": {
+      "path": "checkpoints/electronics_85k/94d47591928e/full/concat_seed42.pt",
+      "sha256": "df988cab2bb8c729b8e2f2df24333a77fcba425cc3bd16fb8439cdad4e5720f2"
+    },
+    "checkpoint_cross_attn": {
+      "path": "checkpoints/electronics_85k/94d47591928e/full/cross_attn_seed42.pt",
+      "sha256": "92aa43b86e4f78c679283b03bd52123acd2996fd3765ceef24ca9b75b34c9bd9"
+    },
+    "checkpoint_mean": {
+      "path": "checkpoints/electronics_85k/94d47591928e/full/mean_seed42.pt",
+      "sha256": "4a351da8a371cf74625bfecf951d420fa4345fd1cecc773d1ddff3a45ad08439"
+    },
+    "val_concat": {
+      "path": "results/electronics_85k/94d47591928e/full_val/concat_seed42.json",
+      "sha256": "dbeb13e314852a3050eef525c0c409a2e4bc3126e4436d2d6db596a1081d3e58"
+    },
+    "val_cross_attn": {
+      "path": "results/electronics_85k/94d47591928e/full_val/cross_attn_seed42.json",
+      "sha256": "62ea9dfd1852222a0566e8126101768d52e1cbf1376488d670116e1c7f668f26"
+    },
+    "val_mean": {
+      "path": "results/electronics_85k/94d47591928e/full_val/mean_seed42.json",
+      "sha256": "751bb9891aba9198accfeed1a332ed5d19aeb1db04ebd20858e5cac3cf483a77"
+    }
+  },
+  "identity": {
+    "config_sha256": "165669b715e7c987722dbe50d2059fc974f5105b8fb21ed0bd269e92be2a2a92",
+    "dataset_id": "electronics_85k",
+    "run_id": "94d47591928e",
+    "seed": 42,
+    "source_fingerprint": "f4d14bd75a01a59410c66bf29bd9736a86bb76d4781ab3051cb9efaf0306faa6",
+    "split_sha256": "9ace1f53ad72f040a8fb5f0f209fa84b8924f939c0b1ca0482fcc12b098245e2",
+    "stage": "full",
+    "upstream": {}
+  },
+  "inputs": {}
+}

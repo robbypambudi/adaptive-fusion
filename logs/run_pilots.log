@@ -1,0 +1,169 @@
+  encode gambar 10000/12000
+  gambar rusak/tidak terbaca: 0
+selesai: 12000 / 12000 valid; kelas valid = [2085, 1614, 1218, 1067, 872, 710, 634, 584, 596, 432, 389, 408, 331, 321, 289, 176, 155, 119]
+  encode gambar 10000/12000
+  gambar rusak/tidak terbaca: 0
+selesai: 12000 / 12000 valid; kelas valid = [4294, 2902, 1195, 979, 614, 545, 418, 413, 268, 214, 158]
+  encode gambar 10000/12000
+  gambar rusak/tidak terbaca: 0
+selesai: 12000 / 12000 valid; kelas valid = [1261, 1181, 1126, 1089, 668, 563, 636, 564, 542, 517, 473, 445, 477, 440, 398, 404, 329, 307, 287, 293]
+== toys Thu Dec  3 16:07:52 +07 2026
+pilot2_toys: device cuda, seeds [42]
+  mean       best val loss 0.9575 @epoch 1, val acc 0.6885
+  concat     best val loss 0.9341 @epoch 2, val acc 0.6896
+  cross_attn best val loss 1.0057 @epoch 3, val acc 0.6734
+[full] seed 42: run 6fc35fafec77 selesai (141.4s)
+  fold 0: optimizer 4915, seleksi 1229, prediksi 1536
+  fold 1: optimizer 4915, seleksi 1229, prediksi 1536
+  fold 2: optimizer 4915, seleksi 1229, prediksi 1536
+  fold 3: optimizer 4915, seleksi 1229, prediksi 1536
+  fold 4: optimizer 4915, seleksi 1229, prediksi 1536
+  label router train {'mean': 2178, 'concat': 2490, 'cross_attn': 3012}
+[oof] seed 42: run e07bb4cb3bf2 selesai (469.2s)
+  terpilih {'pca_dim': 32, 'covariance_type': 'full', 'n_components': 3} 32/balanced: val Dynamic 0.6906, router 0.2849; global val {'mean': 0.6885416666666667, 'concat': 0.6895833333333333, 'cross_attn': 0.6734375}; permutasi p=0.9047619047619048
+[select] seed 42: run 70cb6d151d7e selesai (359.5s)
+[pilot2_toys] data
+  -> /home/ds/riset/adaptive-fusion/results/pilot2_toys/analysis/data.json (0s)
+[pilot2_toys] embedding
+  -> /home/ds/riset/adaptive-fusion/results/pilot2_toys/analysis/embedding.json (1s)
+[pilot2_toys] probe
+  probe image: 0.4984
+  probe title: 0.6406
+  probe text: 0.6047
+  probe image+title: 0.6490
+  probe image+text: 0.6292
+  probe title+text: 0.6760
+  probe image+title+text: 0.6766
+  pca image: 8:0.4167 16:0.4750 32:0.5010 64:0.5219 128:0.5432 256:0.5323 512:0.5047 768:0.4984
+  pca title: 8:0.5484 16:0.6073 32:0.6443 64:0.6484 128:0.6510 256:0.6422 512:0.6141 768:0.6406
+  pca text: 8:0.5172 16:0.5714 32:0.6010 64:0.6167 128:0.6234 256:0.6036 512:0.5917 768:0.6047
+  pca image+title+text: 8:0.6016 16:0.6620 32:0.6797 64:0.6734 128:0.6656 256:0.6547 512:0.6552 768:0.6766
+  -> /home/ds/riset/adaptive-fusion/results/pilot2_toys/analysis/probe.json (50s)
+[pilot2_toys] router
+  router seed 42: decisive 0.2281, routability bal-acc 0.337
+  -> /home/ds/riset/adaptive-fusion/results/pilot2_toys/analysis/router.json (2s)
+== home Thu Dec  3 16:25:03 +07 2026
+pilot2_home: device cuda, seeds [42]
+  mean       best val loss 0.3890 @epoch 2, val acc 0.8927
+  concat     best val loss 0.3768 @epoch 2, val acc 0.8932
+  cross_attn best val loss 0.4055 @epoch 2, val acc 0.8818
+[full] seed 42: run 808fa793f2c4 selesai (143.5s)
+  fold 0: optimizer 4915, seleksi 1229, prediksi 1536
+  fold 1: optimizer 4915, seleksi 1229, prediksi 1536
+  fold 2: optimizer 4915, seleksi 1229, prediksi 1536
+  fold 3: optimizer 4915, seleksi 1229, prediksi 1536
+  fold 4: optimizer 4915, seleksi 1229, prediksi 1536
+  label router train {'mean': 2382, 'concat': 2160, 'cross_attn': 3138}
+[oof] seed 42: run e3b8bbbd2d09 selesai (461.2s)
+  terpilih {'pca_dim': 32, 'covariance_type': 'diag', 'n_components': 8} 16/none: val Dynamic 0.8974, router 0.4630; global val {'mean': 0.8927083333333333, 'concat': 0.8932291666666666, 'cross_attn': 0.8817708333333333}; permutasi p=0.42857142857142855
+[select] seed 42: run 25736d7cf4b6 selesai (328.0s)
+[pilot2_home] data
+  -> /home/ds/riset/adaptive-fusion/results/pilot2_home/analysis/data.json (0s)
+[pilot2_home] embedding
+  -> /home/ds/riset/adaptive-fusion/results/pilot2_home/analysis/embedding.json (1s)
+[pilot2_home] probe
+  probe image: 0.6979
+  probe title: 0.8630
+  probe text: 0.8021
+  probe image+title: 0.8677
+  probe image+text: 0.8318
+  probe title+text: 0.8854
+  probe image+title+text: 0.8859
+  pca image: 8:0.6005 16:0.6562 32:0.6922 64:0.6990 128:0.7182 256:0.7141 512:0.6859 768:0.6979
+  pca title: 8:0.7708 16:0.8302 32:0.8401 64:0.8573 128:0.8552 256:0.8667 512:0.8641 768:0.8630
+  pca text: 8:0.7328 16:0.7729 32:0.7833 64:0.7937 128:0.7953 256:0.8042 512:0.7927 768:0.8021
+  pca image+title+text: 8:0.8135 16:0.8589 32:0.8760 64:0.8776 128:0.8745 256:0.8708 512:0.8844 768:0.8859
+  -> /home/ds/riset/adaptive-fusion/results/pilot2_home/analysis/probe.json (51s)
+[pilot2_home] router
+  router seed 42: decisive 0.0677, routability bal-acc 0.355
+  -> /home/ds/riset/adaptive-fusion/results/pilot2_home/analysis/router.json (2s)
+== sports Thu Dec  3 16:41:36 +07 2026
+pilot2_sports: device cuda, seeds [42]
+  mean       best val loss 0.4978 @epoch 1, val acc 0.8453
+  concat     best val loss 0.4937 @epoch 1, val acc 0.8469
+  cross_attn best val loss 0.6141 @epoch 2, val acc 0.8234
+[full] seed 42: run e32a181dfc82 selesai (141.8s)
+  fold 0: optimizer 4915, seleksi 1229, prediksi 1536
+  fold 1: optimizer 4915, seleksi 1229, prediksi 1536
+  fold 2: optimizer 4915, seleksi 1229, prediksi 1536
+  fold 3: optimizer 4915, seleksi 1229, prediksi 1536
+  fold 4: optimizer 4915, seleksi 1229, prediksi 1536
+  label router train {'mean': 2430, 'concat': 3678, 'cross_attn': 1572}
+[oof] seed 42: run 95ad0718ac7d selesai (482.6s)
+  terpilih {'pca_dim': 16, 'covariance_type': 'full', 'n_components': 3} 32/none: val Dynamic 0.8510, router 0.2839; global val {'mean': 0.8453125, 'concat': 0.846875, 'cross_attn': 0.8234375}; permutasi p=0.9523809523809523
+[select] seed 42: run 79d777abb444 selesai (328.9s)
+[pilot2_sports] data
+  -> /home/ds/riset/adaptive-fusion/results/pilot2_sports/analysis/data.json (0s)
+[pilot2_sports] embedding
+  -> /home/ds/riset/adaptive-fusion/results/pilot2_sports/analysis/embedding.json (1s)
+[pilot2_sports] probe
+  probe image: 0.6594
+  probe title: 0.7974
+  probe text: 0.7250
+  probe image+title: 0.8542
+  probe image+text: 0.8104
+  probe title+text: 0.8443
+  probe image+title+text: 0.8724
+  pca image: 8:0.4464 16:0.5214 32:0.5896 64:0.6302 128:0.6562 256:0.6703 512:0.6458 768:0.6599
+  pca title: 8:0.6292 16:0.7365 32:0.7703 64:0.7891 128:0.8005 256:0.7927 512:0.7854 768:0.7974
+  pca text: 8:0.5599 16:0.6505 32:0.7073 64:0.7208 128:0.7260 256:0.7109 512:0.6969 768:0.7250
+  pca image+title+text: 8:0.6953 16:0.7964 32:0.8365 64:0.8401 128:0.8443 256:0.8516 512:0.8651 768:0.8724
+  -> /home/ds/riset/adaptive-fusion/results/pilot2_sports/analysis/probe.json (45s)
+[pilot2_sports] router
+  router seed 42: decisive 0.1401, routability bal-acc 0.350
+  -> /home/ds/riset/adaptive-fusion/results/pilot2_sports/analysis/router.json (3s)
+== encoder_size Thu Dec  3 16:58:24 +07 2026
+[small] facebook/dinov2-small + BAAI/bge-small-en-v1.5
+Traceback (most recent call last):
+  File "/home/ds/riset/adaptive-fusion/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 414, in safe_load_json_file
+    config_dict = json.loads(text)
+                  ^^^^^^^^^^^^^^^^
+  File "/home/ds/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/json/decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ds/riset/adaptive-fusion/.venv/lib/python3.12/site-packages/transformers/models/auto/image_processing_auto.py", line 629, in from_pretrained
+    config_dict, _ = ImageProcessingMixin.get_image_processor_dict(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/riset/adaptive-fusion/.venv/lib/python3.12/site-packages/transformers/image_processing_base.py", line 347, in get_image_processor_dict
+    image_processor_dict = safe_load_json_file(resolved_image_processor_file)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/riset/adaptive-fusion/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 416, in safe_load_json_file
+    raise OSError(f"It looks like the config file at '{json_file}' is not a valid JSON file.")
+OSError: It looks like the config file at '/home/ds/.cache/huggingface/hub/models--facebook--dinov2-small/snapshots/ed25f3a31f01632728cabb09d1542f84ab7b0056/config.json' is not a valid JSON file.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ds/riset/adaptive-fusion/scripts/encoder_size.py", line 172, in <module>
+    main()
+  File "/home/ds/riset/adaptive-fusion/scripts/encoder_size.py", line 134, in main
+    img, img_stats = encode_images(img_name, paths, device, cfg["image_batch"])
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/riset/adaptive-fusion/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/riset/adaptive-fusion/scripts/encoder_size.py", line 38, in encode_images
+    proc = AutoImageProcessor.from_pretrained(name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/riset/adaptive-fusion/.venv/lib/python3.12/site-packages/transformers/models/auto/image_processing_auto.py", line 633, in from_pretrained
+    raise initial_exception
+  File "/home/ds/riset/adaptive-fusion/.venv/lib/python3.12/site-packages/transformers/models/auto/image_processing_auto.py", line 623, in from_pretrained
+    config_dict, _ = ImageProcessingMixin.get_image_processor_dict(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/riset/adaptive-fusion/.venv/lib/python3.12/site-packages/transformers/image_processing_base.py", line 347, in get_image_processor_dict
+    image_processor_dict = safe_load_json_file(resolved_image_processor_file)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ds/riset/adaptive-fusion/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 416, in safe_load_json_file
+    raise OSError(f"It looks like the config file at '{json_file}' is not a valid JSON file.")
+OSError: It looks like the config file at '/home/ds/.cache/huggingface/hub/models--facebook--dinov2-small/snapshots/ed25f3a31f01632728cabb09d1542f84ab7b0056/preprocessor_config.json' is not a valid JSON file.
+SELESAI Thu Dec  3 16:58:35 +07 2026

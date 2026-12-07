@@ -1,0 +1,155 @@
+{
+ "per_seed": {
+  "42": {
+   "val_global_acc": {
+    "mean": 0.8927083333333333,
+    "concat": 0.8932291666666666,
+    "cross_attn": 0.8817708333333333
+   },
+   "val_oracle_acc": 0.9203125,
+   "val_dynamic_acc_selected": 0.8973958333333333,
+   "val_permutation_p": 0.42857142857142855,
+   "val_all_correct": 0.8526041666666667,
+   "val_all_wrong": 0.0796875,
+   "val_decisive": 0.06770833333333333,
+   "label_margin": {
+    "mean": 0.033008105831987676,
+    "p5": 0.00011235177516937256,
+    "p25": 0.0009699612855911255,
+    "p50": 0.004179464653134346,
+    "p75": 0.020551674533635378,
+    "p95": 0.17556691719219086
+   },
+   "label_margin_below": {
+    "0.01": 0.64375,
+    "0.05": 0.8390625
+   },
+   "label_dist_train_oof": [
+    2382,
+    2160,
+    3138
+   ],
+   "label_dist_val": [
+    677,
+    905,
+    338
+   ],
+   "label_tv_distance_oof_vs_val": 0.23255208333333333,
+   "mean_true_conf_oof_train": {
+    "mean": 0.8403,
+    "concat": 0.831,
+    "cross_attn": 0.8452
+   },
+   "mean_true_conf_full_val": {
+    "mean": 0.8613,
+    "concat": 0.8646,
+    "cross_attn": 0.8411
+   },
+   "routability": {
+    "label_acc": 0.321875,
+    "label_balanced_acc": 0.3546343471284823,
+    "majority_label_acc": 0.17604166666666668,
+    "chance_balanced_acc": 0.3333333333333333,
+    "decisive_n": 130,
+    "decisive_acc_logreg_router": 0.5538461538461539,
+    "decisive_acc_majority": 0.4307692307692308,
+    "decisive_acc_best_single": 0.6,
+    "val_acc_logreg_router": 0.8901041666666667
+   }
+  }
+ },
+ "label_agreement_across_seeds_val": {},
+ "_meta": {
+  "dataset_id": "pilot2_home",
+  "source_fingerprint": "0f0d5c29ed1171e6a28f73bc452df20bc60a7a58e1d24d9dae2ad77e6e2d2d2d",
+  "split_sha256": "1551d997c40b7e2406950daa1ef3e997c15883135f20c8265bfb19e7edb53314",
+  "run_ids": {
+   "42": {
+    "full": "808fa793f2c4",
+    "oof": "e3b8bbbd2d09",
+    "select": "25736d7cf4b6"
+   }
+  },
+  "pilot": true,
+  "analysis_config": {
+   "probe": {
+    "l2": 0.001,
+    "max_iter": 300,
+    "modality_sets": [
+     [
+      "image"
+     ],
+     [
+      "title"
+     ],
+     [
+      "text"
+     ],
+     [
+      "image",
+      "title"
+     ],
+     [
+      "image",
+      "text"
+     ],
+     [
+      "title",
+      "text"
+     ],
+     [
+      "image",
+      "title",
+      "text"
+     ]
+    ],
+    "pca_dims": [
+     8,
+     16,
+     32,
+     64,
+     128,
+     256,
+     512,
+     768
+    ]
+   },
+   "embedding": {
+    "pca_subsample": 20000,
+    "cka_subsample": 10000
+   },
+   "router": {
+    "margin_thresholds": [
+     0.01,
+     0.05
+    ]
+   },
+   "metrics": {
+    "ece_bins": 15
+   },
+   "latency": {
+    "warmup": 10,
+    "repeats": 50,
+    "batch_sizes": [
+     1,
+     256
+    ],
+    "devices": [
+     "cuda",
+     "cpu"
+    ],
+    "cpu_threads": 1,
+    "encoder_batch_sizes": [
+     1,
+     32
+    ],
+    "encoder_samples": 64
+   },
+   "seed": 0
+  },
+  "seconds": 2.2949111461639404,
+  "device": "cuda",
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5090"
+ }
+}

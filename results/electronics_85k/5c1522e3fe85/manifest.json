@@ -1,0 +1,47 @@
+{
+  "files": {
+    "featurizer": {
+      "path": "data/processed/electronics_85k/5c1522e3fe85/router_model/seed42/featurizer.pkl",
+      "sha256": "e3d5ae2cf7f0d6a44dbacf6d5fd9a5499bdf1e547cae404a21c80c75608d3c3e"
+    },
+    "router": {
+      "path": "data/processed/electronics_85k/5c1522e3fe85/router_model/seed42/router.pt",
+      "sha256": "ee857ab684ba26a21f0be5d352ef6ef3c7d5cc24ba7356a5df66da6562f46b93"
+    },
+    "selection": {
+      "path": "results/electronics_85k/5c1522e3fe85/router_selection/seed42.json",
+      "sha256": "4485536aab3a84c60c768d1641d260bec572676d03d2728433b8b6de38f7d5ce"
+    }
+  },
+  "identity": {
+    "config_sha256": "8250c04e7402533997470744b559247a42708866066f44183306dccaf053b5c5",
+    "dataset_id": "electronics_85k",
+    "run_id": "5c1522e3fe85",
+    "seed": 42,
+    "source_fingerprint": "f4d14bd75a01a59410c66bf29bd9736a86bb76d4781ab3051cb9efaf0306faa6",
+    "split_sha256": "9ace1f53ad72f040a8fb5f0f209fa84b8924f939c0b1ca0482fcc12b098245e2",
+    "stage": "select",
+    "upstream": {
+      "full": "94d47591928e",
+      "oof": "fe5f1680094c"
+    }
+  },
+  "inputs": {
+    "checkpoint_concat": {
+      "path": "checkpoints/electronics_85k/94d47591928e/full/concat_seed42.pt",
+      "sha256": "df988cab2bb8c729b8e2f2df24333a77fcba425cc3bd16fb8439cdad4e5720f2"
+    },
+    "checkpoint_cross_attn": {
+      "path": "checkpoints/electronics_85k/94d47591928e/full/cross_attn_seed42.pt",
+      "sha256": "92aa43b86e4f78c679283b03bd52123acd2996fd3765ceef24ca9b75b34c9bd9"
+    },
+    "checkpoint_mean": {
+      "path": "checkpoints/electronics_85k/94d47591928e/full/mean_seed42.pt",
+      "sha256": "4a351da8a371cf74625bfecf951d420fa4345fd1cecc773d1ddff3a45ad08439"
+    },
+    "confidences": {
+      "path": "data/processed/electronics_85k/fe5f1680094c/router/seed42/confidences.npz",
+      "sha256": "bde9c5cca23a82c551fa8a148057072f4e3292cff6d6b8fefd17f2b6fd6adf90"
+    }
+  }
+}

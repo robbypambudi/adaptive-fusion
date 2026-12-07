@@ -1,0 +1,2644 @@
+{
+  "candidates": [
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 2,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 2,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 2,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 2,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6901041666666666,
+      "val_router_acc": 0.29791666666666666,
+      "val_routing_counts": [
+        1132,
+        788,
+        0
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 3,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 3,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6895833333333333,
+      "val_router_acc": 0.42083333333333334,
+      "val_routing_counts": [
+        0,
+        1920,
+        0
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 3,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 3,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6838541666666667,
+      "val_router_acc": 0.3229166666666667,
+      "val_routing_counts": [
+        935,
+        985,
+        0
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 4,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 4,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6859375,
+      "val_router_acc": 0.3109375,
+      "val_routing_counts": [
+        1139,
+        781,
+        0
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 4,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 4,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6703125,
+      "val_router_acc": 0.4395833333333333,
+      "val_routing_counts": [
+        0,
+        351,
+        1569
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 5,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 5,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.675,
+      "val_router_acc": 0.3697916666666667,
+      "val_routing_counts": [
+        0,
+        256,
+        1664
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 5,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 5,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6807291666666667,
+      "val_router_acc": 0.47239583333333335,
+      "val_routing_counts": [
+        0,
+        1541,
+        379
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 6,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 6,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6739583333333333,
+      "val_router_acc": 0.3619791666666667,
+      "val_routing_counts": [
+        356,
+        0,
+        1564
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 6,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 6,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 8,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6697916666666667,
+      "val_router_acc": 0.4203125,
+      "val_routing_counts": [
+        0,
+        225,
+        1695
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 8,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6802083333333333,
+      "val_router_acc": 0.384375,
+      "val_routing_counts": [
+        753,
+        661,
+        506
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 8,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6703125,
+      "val_router_acc": 0.41875,
+      "val_routing_counts": [
+        0,
+        252,
+        1668
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 8,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6807291666666667,
+      "val_router_acc": 0.38645833333333335,
+      "val_routing_counts": [
+        745,
+        673,
+        502
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 10,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6828125,
+      "val_router_acc": 0.3953125,
+      "val_routing_counts": [
+        0,
+        1451,
+        469
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 10,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6875,
+      "val_router_acc": 0.41822916666666665,
+      "val_routing_counts": [
+        0,
+        1842,
+        78
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 10,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 10,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6833333333333333,
+      "val_router_acc": 0.39791666666666664,
+      "val_routing_counts": [
+        154,
+        1121,
+        645
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 2,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 2,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 2,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 2,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6890625,
+      "val_router_acc": 0.32708333333333334,
+      "val_routing_counts": [
+        1007,
+        913,
+        0
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 3,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 3,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6833333333333333,
+      "val_router_acc": 0.33645833333333336,
+      "val_routing_counts": [
+        872,
+        1048,
+        0
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 3,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 3,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6838541666666667,
+      "val_router_acc": 0.33697916666666666,
+      "val_routing_counts": [
+        891,
+        1029,
+        0
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 4,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 4,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6791666666666667,
+      "val_router_acc": 0.39166666666666666,
+      "val_routing_counts": [
+        682,
+        489,
+        749
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 4,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 4,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6807291666666667,
+      "val_router_acc": 0.38645833333333335,
+      "val_routing_counts": [
+        184,
+        1029,
+        707
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 5,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6708333333333333,
+      "val_router_acc": 0.42604166666666665,
+      "val_routing_counts": [
+        0,
+        275,
+        1645
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 5,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6765625,
+      "val_router_acc": 0.3802083333333333,
+      "val_routing_counts": [
+        0,
+        603,
+        1317
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 5,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6713541666666667,
+      "val_router_acc": 0.43020833333333336,
+      "val_routing_counts": [
+        0,
+        243,
+        1677
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 5,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6833333333333333,
+      "val_router_acc": 0.4708333333333333,
+      "val_routing_counts": [
+        0,
+        1405,
+        515
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 6,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 6,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.36666666666666664,
+      "val_routing_counts": [
+        306,
+        0,
+        1614
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 6,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 6,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 8,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6729166666666667,
+      "val_router_acc": 0.41510416666666666,
+      "val_routing_counts": [
+        0,
+        222,
+        1698
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 8,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6744791666666666,
+      "val_router_acc": 0.3958333333333333,
+      "val_routing_counts": [
+        572,
+        665,
+        683
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 8,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4171875,
+      "val_routing_counts": [
+        0,
+        255,
+        1665
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 8,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6739583333333333,
+      "val_router_acc": 0.37083333333333335,
+      "val_routing_counts": [
+        583,
+        533,
+        804
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 10,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6770833333333334,
+      "val_router_acc": 0.38958333333333334,
+      "val_routing_counts": [
+        0,
+        1320,
+        600
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 10,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6859375,
+      "val_router_acc": 0.41875,
+      "val_routing_counts": [
+        0,
+        1792,
+        128
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 10,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 10,
+        "pca_dim": 16
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6817708333333333,
+      "val_router_acc": 0.390625,
+      "val_routing_counts": [
+        329,
+        1079,
+        512
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 2,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 2,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 2,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 2,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6802083333333333,
+      "val_router_acc": 0.4296875,
+      "val_routing_counts": [
+        0,
+        1185,
+        735
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 3,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 3,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6848958333333334,
+      "val_router_acc": 0.4041666666666667,
+      "val_routing_counts": [
+        1,
+        1642,
+        277
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 3,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 3,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6791666666666667,
+      "val_router_acc": 0.3536458333333333,
+      "val_routing_counts": [
+        396,
+        1247,
+        277
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 4,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 4,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6703125,
+      "val_router_acc": 0.39166666666666666,
+      "val_routing_counts": [
+        278,
+        209,
+        1433
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 4,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 4,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.671875,
+      "val_router_acc": 0.39427083333333335,
+      "val_routing_counts": [
+        259,
+        214,
+        1447
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 5,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6723958333333333,
+      "val_router_acc": 0.37083333333333335,
+      "val_routing_counts": [
+        334,
+        0,
+        1586
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 5,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6875,
+      "val_router_acc": 0.378125,
+      "val_routing_counts": [
+        0,
+        1351,
+        569
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 5,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 5,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6833333333333333,
+      "val_router_acc": 0.35625,
+      "val_routing_counts": [
+        322,
+        1460,
+        138
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 6,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 6,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6713541666666667,
+      "val_router_acc": 0.42291666666666666,
+      "val_routing_counts": [
+        0,
+        168,
+        1752
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 6,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6713541666666667,
+      "val_router_acc": 0.421875,
+      "val_routing_counts": [
+        0,
+        132,
+        1788
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 6,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6807291666666667,
+      "val_router_acc": 0.31145833333333334,
+      "val_routing_counts": [
+        1125,
+        195,
+        600
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 8,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 8,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6760416666666667,
+      "val_router_acc": 0.384375,
+      "val_routing_counts": [
+        107,
+        154,
+        1659
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 8,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6739583333333333,
+      "val_router_acc": 0.37395833333333334,
+      "val_routing_counts": [
+        253,
+        0,
+        1667
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 8,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6802083333333333,
+      "val_router_acc": 0.3151041666666667,
+      "val_routing_counts": [
+        890,
+        667,
+        363
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 10,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6833333333333333,
+      "val_router_acc": 0.37447916666666664,
+      "val_routing_counts": [
+        0,
+        1472,
+        448
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 10,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6895833333333333,
+      "val_router_acc": 0.39427083333333335,
+      "val_routing_counts": [
+        0,
+        1762,
+        158
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 10,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 10,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6854166666666667,
+      "val_router_acc": 0.409375,
+      "val_routing_counts": [
+        260,
+        1375,
+        285
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 2,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 2,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6729166666666667,
+      "val_router_acc": 0.39427083333333335,
+      "val_routing_counts": [
+        0,
+        819,
+        1101
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 2,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 2,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6833333333333333,
+      "val_router_acc": 0.31614583333333335,
+      "val_routing_counts": [
+        1042,
+        878,
+        0
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 3,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 3,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6895833333333333,
+      "val_router_acc": 0.34427083333333336,
+      "val_routing_counts": [
+        727,
+        1193,
+        0
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 3,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 3,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.690625,
+      "val_router_acc": 0.28489583333333335,
+      "val_routing_counts": [
+        1313,
+        600,
+        7
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 4,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 4,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6807291666666667,
+      "val_router_acc": 0.34791666666666665,
+      "val_routing_counts": [
+        656,
+        352,
+        912
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 4,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 4,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6786458333333333,
+      "val_router_acc": 0.3463541666666667,
+      "val_routing_counts": [
+        653,
+        344,
+        923
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 5,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6744791666666666,
+      "val_router_acc": 0.36354166666666665,
+      "val_routing_counts": [
+        351,
+        0,
+        1569
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 5,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6697916666666667,
+      "val_router_acc": 0.37604166666666666,
+      "val_routing_counts": [
+        0,
+        859,
+        1061
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 5,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 5,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6854166666666667,
+      "val_router_acc": 0.359375,
+      "val_routing_counts": [
+        376,
+        691,
+        853
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 6,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 6,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6708333333333333,
+      "val_router_acc": 0.39166666666666666,
+      "val_routing_counts": [
+        388,
+        261,
+        1271
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 6,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 6,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 8,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6739583333333333,
+      "val_router_acc": 0.421875,
+      "val_routing_counts": [
+        0,
+        235,
+        1685
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 8,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6822916666666666,
+      "val_router_acc": 0.34427083333333336,
+      "val_routing_counts": [
+        830,
+        576,
+        514
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 8,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6760416666666667,
+      "val_router_acc": 0.37864583333333335,
+      "val_routing_counts": [
+        513,
+        379,
+        1028
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 8,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6770833333333334,
+      "val_router_acc": 0.3932291666666667,
+      "val_routing_counts": [
+        589,
+        627,
+        704
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 10,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6802083333333333,
+      "val_router_acc": 0.3703125,
+      "val_routing_counts": [
+        0,
+        1380,
+        540
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 10,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6854166666666667,
+      "val_router_acc": 0.39010416666666664,
+      "val_routing_counts": [
+        0,
+        1678,
+        242
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 10,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "full",
+        "n_components": 10,
+        "pca_dim": 32
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.675,
+      "val_router_acc": 0.4010416666666667,
+      "val_routing_counts": [
+        326,
+        1180,
+        414
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 2,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 2,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 2,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 2,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6895833333333333,
+      "val_router_acc": 0.42083333333333334,
+      "val_routing_counts": [
+        0,
+        1920,
+        0
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 3,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 3,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6895833333333333,
+      "val_router_acc": 0.42083333333333334,
+      "val_routing_counts": [
+        0,
+        1920,
+        0
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 3,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 3,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6791666666666667,
+      "val_router_acc": 0.32864583333333336,
+      "val_routing_counts": [
+        957,
+        779,
+        184
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 4,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 4,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6807291666666667,
+      "val_router_acc": 0.3802083333333333,
+      "val_routing_counts": [
+        377,
+        1543,
+        0
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 4,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 4,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6666666666666666,
+      "val_router_acc": 0.4010416666666667,
+      "val_routing_counts": [
+        440,
+        328,
+        1152
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 5,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 5,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.678125,
+      "val_router_acc": 0.4578125,
+      "val_routing_counts": [
+        263,
+        1338,
+        319
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 5,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 5,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6776041666666667,
+      "val_router_acc": 0.45677083333333335,
+      "val_routing_counts": [
+        273,
+        1331,
+        316
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 6,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 6,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6848958333333334,
+      "val_router_acc": 0.4192708333333333,
+      "val_routing_counts": [
+        723,
+        878,
+        319
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 6,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.4,
+      "val_routing_counts": [
+        0,
+        0,
+        1920
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 6,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.684375,
+      "val_router_acc": 0.41822916666666665,
+      "val_routing_counts": [
+        725,
+        874,
+        321
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 8,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.39427083333333335,
+      "val_routing_counts": [
+        65,
+        0,
+        1855
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 8,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.684375,
+      "val_router_acc": 0.30364583333333334,
+      "val_routing_counts": [
+        1215,
+        236,
+        469
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 8,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6734375,
+      "val_router_acc": 0.39427083333333335,
+      "val_routing_counts": [
+        65,
+        0,
+        1855
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 8,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.684375,
+      "val_router_acc": 0.33125,
+      "val_routing_counts": [
+        1129,
+        324,
+        467
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 10,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6859375,
+      "val_router_acc": 0.38333333333333336,
+      "val_routing_counts": [
+        0,
+        1492,
+        428
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 10,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 16
+      },
+      "val_dynamic_acc": 0.6901041666666666,
+      "val_router_acc": 0.40677083333333336,
+      "val_routing_counts": [
+        0,
+        1792,
+        128
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 10,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "none",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6729166666666667,
+      "val_router_acc": 0.40677083333333336,
+      "val_routing_counts": [
+        66,
+        135,
+        1719
+      ]
+    },
+    {
+      "gmm": {
+        "covariance_type": "diag",
+        "n_components": 10,
+        "pca_dim": 64
+      },
+      "router": {
+        "class_weight": "balanced",
+        "hidden": 32
+      },
+      "val_dynamic_acc": 0.6838541666666667,
+      "val_router_acc": 0.36666666666666664,
+      "val_routing_counts": [
+        1048,
+        438,
+        434
+      ]
+    }
+  ],
+  "dataset_id": "pilot2_toys",
+  "permutation": {
+    "dynamic_acc": {
+      "exceeds_p95": false,
+      "n_permutations": 20,
+      "null_mean": 0.6987760416666667,
+      "null_p95": 0.703125,
+      "null_scores": [
+        0.6994791666666667,
+        0.6911458333333333,
+        0.7005208333333334,
+        0.7015625,
+        0.6901041666666666,
+        0.6994791666666667,
+        0.6994791666666667,
+        0.6994791666666667,
+        0.6901041666666666,
+        0.7010416666666667,
+        0.6947916666666667,
+        0.7026041666666667,
+        0.703125,
+        0.7005208333333334,
+        0.6984375,
+        0.7010416666666667,
+        0.7010416666666667,
+        0.703125,
+        0.6994791666666667,
+        0.6989583333333333
+      ],
+      "observed": 0.690625,
+      "p_value": 0.9047619047619048
+    },
+    "note": "Setiap permutasi mengulang seluruh seleksi (GMM-006). Diagnostik, bukan tes lulus.",
+    "router_acc": {
+      "exceeds_p95": false,
+      "n_permutations": 20,
+      "null_mean": 0.3869791666666667,
+      "null_p95": 0.40880208333333334,
+      "null_scores": [
+        0.40572916666666664,
+        0.34270833333333334,
+        0.3859375,
+        0.4010416666666667,
+        0.3802083333333333,
+        0.4041666666666667,
+        0.3885416666666667,
+        0.40520833333333334,
+        0.4078125,
+        0.4036458333333333,
+        0.3151041666666667,
+        0.35,
+        0.34270833333333334,
+        0.4015625,
+        0.3848958333333333,
+        0.4010416666666667,
+        0.4041666666666667,
+        0.38645833333333335,
+        0.4010416666666667,
+        0.4276041666666667
+      ],
+      "observed": 0.28489583333333335,
+      "p_value": 1.0
+    }
+  },
+  "router_label_counts": {
+    "train_oof": [
+      2178,
+      2490,
+      3012
+    ],
+    "val": [
+      344,
+      808,
+      768
+    ]
+  },
+  "run_id": "70cb6d151d7e",
+  "seed": 42,
+  "selected": {
+    "gmm": {
+      "covariance_type": "full",
+      "n_components": 3,
+      "pca_dim": 32
+    },
+    "router": {
+      "class_weight": "balanced",
+      "dropout": 0.1,
+      "hidden": 32,
+      "lr": 0.01,
+      "max_epochs": 200,
+      "patience": 20,
+      "weight_decay": 0.0001
+    },
+    "rule": "max val_dynamic_acc; seri -> K terkecil -> urutan grid"
+  },
+  "upstream": {
+    "full": "6fc35fafec77",
+    "oof": "e07bb4cb3bf2"
+  },
+  "val": {
+    "dynamic_acc": 0.690625,
+    "global_acc": {
+      "concat": 0.6895833333333333,
+      "cross_attn": 0.6734375,
+      "mean": 0.6885416666666667
+    },
+    "majority_router": {
+      "dynamic_acc": 0.6734375,
+      "method": "cross_attn",
+      "router_acc": 0.4
+    },
+    "n": 1920,
+    "router_acc": 0.28489583333333335,
+    "router_acc_independent_expectation": 0.25549262152777774,
+    "routing_counts": {
+      "concat": 600,
+      "cross_attn": 7,
+      "mean": 1313
+    }
+  }
+}
