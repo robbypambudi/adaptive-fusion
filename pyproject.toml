@@ -32,6 +32,12 @@ report = [
     "matplotlib>=3.8",
     "reportlab>=4.0",
 ]
+# Notebook kompilasi eksperimen (kompilasi_eksperimen_gmm_router.ipynb)
+notebook = [
+    "ipykernel>=6.0",
+    "jinja2>=3.1",
+    "matplotlib>=3.8",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]
